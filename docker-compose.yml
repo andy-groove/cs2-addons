@@ -31,7 +31,7 @@ services:
             - CS2_HOST_WORKSHOP_MAP                           # The workshop map to use. If collection is also defined, this is the starting map.
       
             # Bots
-            - CS2_BOT_DIFFICULTY=3                            # (0 - easy, 1 - normal, 2 - hard, 3 - expert)
+            - CS2_BOT_DIFFICULTY                              # (0 - easy, 1 - normal, 2 - hard, 3 - expert)
             - CS2_BOT_QUOTA=0                                 # (Number of bots)
             - CS2_BOT_QUOTA_MODE=fill                         # (fill, competitive)
 
@@ -60,19 +60,19 @@ services:
               # server data
             - cs2:/home/steam/cs2-dedicated
 
+              # addons
+            - ./agds/csgo/addons:/home/steam/cs2-dedicated/game/csgo/addons
+
+              # hooks
+            - ./agds/hooks/pre.sh:/home/steam/cs2-dedicated/pre.sh:ro
+
               # configs
             - ./agds/csgo/cfg:/home/steam/cs2-dedicated/game/csgo/cfg/custom:ro
             - ./agds/csgo/cfg/gamemode_competitive_server.cfg:/opt/agds/gamemode_competitive_server.cfg:ro
             - ./agds/csgo/gamemodes_server.txt:/opt/agds/gamemodes_server.txt:ro
 
-              # addons
-            - ./agds/csgo/addons:/home/steam/cs2-dedicated/game/csgo/addons
-
               # overrides
             - ./agds/csgo/overrides:/home/steam/cs2-dedicated/game/csgo/overrides
-
-              # hooks
-            - ./agds/hooks/pre.sh:/home/steam/cs2-dedicated/pre.sh:ro
 
               # timezone
             - /etc/localtime:/etc/localtime:ro

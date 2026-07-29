@@ -28,10 +28,10 @@
                 "de_cache"    ""
                 "de_anubis"   ""
                 "de_ancient"  ""
+                "de_nuke"     ""
                 "de_mirage"   ""
                 "de_inferno"  ""
                 "de_dust2"    ""
-                "de_nuke"     ""
             }
         }
     }

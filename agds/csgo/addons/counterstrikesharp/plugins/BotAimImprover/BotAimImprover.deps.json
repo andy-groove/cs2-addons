@@ -8,14 +8,13 @@
     ".NETCoreApp,Version=v10.0": {
       "BotAimImprover/1.0.0": {
         "dependencies": {
-          "CounterStrikeSharp.API": "1.0.369",
-          "RayTraceApi": "1.0.0.0"
+          "CounterStrikeSharp.API": "1.0.371"
         },
         "runtime": {
           "BotAimImprover.dll": {}
         }
       },
-      "CounterStrikeSharp.API/1.0.369": {
+      "CounterStrikeSharp.API/1.0.371": {
         "dependencies": {
           "FastGenericNew": "3.3.1",
           "McMaster.NETCore.Plugins": "1.4.0",
@@ -31,8 +30,8 @@
         },
         "runtime": {
           "lib/net10.0/CounterStrikeSharp.API.dll": {
-            "assemblyVersion": "1.0.369.0",
-            "fileVersion": "1.0.369.0"
+            "assemblyVersion": "1.0.371.0",
+            "fileVersion": "1.0.371.0"
           }
         }
       },
@@ -523,14 +522,6 @@
             "fileVersion": "0.19.0.0"
           }
         }
-      },
-      "RayTraceApi/1.0.0.0": {
-        "runtime": {
-          "RayTraceApi.dll": {
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.0.0.0"
-          }
-        }
       }
     }
   },
@@ -540,12 +531,12 @@
       "serviceable": false,
       "sha512": ""
     },
-    "CounterStrikeSharp.API/1.0.369": {
+    "CounterStrikeSharp.API/1.0.371": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-lecPxli/kJ5nczUWmnLLsMFRJai0/Lz5UMJ2Z2+qi66Lea+HNsIO729WXidu4B1tQjgtgTyF+Bxu75HpkF6idA==",
-      "path": "counterstrikesharp.api/1.0.369",
-      "hashPath": "counterstrikesharp.api.1.0.369.nupkg.sha512"
+      "sha512": "sha512-K9zmwFh+YGkuZaz0d1AY6/Ec1I1NVrCdNlL4OKFQ0fWhHnCfL7uPAsvan3qR6aHLDkY7U4hjfwrHErY40NKQxQ==",
+      "path": "counterstrikesharp.api/1.0.371",
+      "hashPath": "counterstrikesharp.api.1.0.371.nupkg.sha512"
     },
     "FastGenericNew/3.3.1": {
       "type": "package",
@@ -819,11 +810,6 @@
       "sha512": "sha512-GlI2o8R8jbZIaE+YX6uA/VoAOH7zIxYeqxDm7jHW2hqUhuB+q19oKold35FkMuv8IZDoCqsTMolaBv2eBLBmrQ==",
       "path": "tomlyn/0.19.0",
       "hashPath": "tomlyn.0.19.0.nupkg.sha512"
-    },
-    "RayTraceApi/1.0.0.0": {
-      "type": "reference",
-      "serviceable": false,
-      "sha512": ""
     }
   }
 }

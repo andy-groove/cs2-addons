@@ -1,0 +1,164 @@
+2026-07-28 02:43:50.140 +03:00 [INFO] plugin:Patches - Bot AI Bot AI Patches loading...
+2026-07-28 02:43:50.160 +03:00 [INFO] plugin:Patches - Bot AI 'HasVisitedEnemySpawn' patched at 0x76AF56DD79A0 (7 bytes).
+2026-07-28 02:43:50.160 +03:00 [INFO] plugin:Patches - Bot AI HasVisitedEnemySpawn: applied.
+2026-07-28 02:43:50.164 +03:00 [INFO] plugin:Patches - Bot AI 'GameState_Reset' patched at 0x76AF56A9E1EE (8 bytes).
+2026-07-28 02:43:50.164 +03:00 [INFO] plugin:Patches - Bot AI GameState_Reset: applied.
+2026-07-28 02:43:50.167 +03:00 [INFO] plugin:Patches - Bot AI 'Idle_IsSafeAlwaysFalse' patched at 0x76AF562872C2 (2 bytes).
+2026-07-28 02:43:50.167 +03:00 [INFO] plugin:Patches - Bot AI Idle_IsSafeAlwaysFalse: applied.
+2026-07-28 02:43:50.176 +03:00 [EROR] plugin:Patches - Bot AI 'EscapeFromBomb_OnEnter_NoEquipKnife': signature not found.
+2026-07-28 02:43:50.176 +03:00 [EROR] plugin:Patches - Bot AI EscapeFromBomb_OnEnter_NoEquipKnife: FAILED.
+2026-07-28 02:43:50.179 +03:00 [INFO] plugin:Patches - Bot AI 'EscapeFromBomb_OnUpdate_NoEquipKnife' patched at 0x76AF56284119 (5 bytes).
+2026-07-28 02:43:50.179 +03:00 [INFO] plugin:Patches - Bot AI EscapeFromBomb_OnUpdate_NoEquipKnife: applied.
+2026-07-28 02:43:50.188 +03:00 [EROR] plugin:Patches - Bot AI 'EscapeFromFlames_OnEnter_NoEquipKnife': signature not found.
+2026-07-28 02:43:50.188 +03:00 [EROR] plugin:Patches - Bot AI EscapeFromFlames_OnEnter_NoEquipKnife: FAILED.
+2026-07-28 02:43:50.191 +03:00 [INFO] plugin:Patches - Bot AI 'PlantBombLookAtPriorityLow' patched at 0x76AF56280BEF (5 bytes).
+2026-07-28 02:43:50.191 +03:00 [INFO] plugin:Patches - Bot AI PlantBombLookAtPriorityLow: applied.
+2026-07-28 02:43:50.193 +03:00 [INFO] plugin:Patches - Bot AI 'DefuseBombLookAtPriorityLow' patched at 0x76AF56282698 (5 bytes).
+2026-07-28 02:43:50.193 +03:00 [INFO] plugin:Patches - Bot AI DefuseBombLookAtPriorityLow: applied.
+2026-07-28 02:43:50.212 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBomb_SkipIsVisibleCheck': signature not found.
+2026-07-28 02:43:50.212 +03:00 [EROR] plugin:Patches - Bot AI DefuseBomb_SkipIsVisibleCheck: FAILED.
+2026-07-28 02:43:50.232 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_SkipFireRateCheck': signature not found.
+2026-07-28 02:43:50.232 +03:00 [EROR] plugin:Patches - Bot AI AttackState_SkipFireRateCheck: FAILED.
+2026-07-28 02:43:50.233 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipSteadyFireShortcut' patched at 0x76AF5628DE67 (6 bytes).
+2026-07-28 02:43:50.233 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipSteadyFireShortcut: applied.
+2026-07-28 02:43:50.235 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipZoomFireShortcut' patched at 0x76AF5628E19E (6 bytes).
+2026-07-28 02:43:50.235 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipZoomFireShortcut: applied.
+2026-07-28 02:43:50.236 +03:00 [INFO] plugin:Patches - Bot AI 'SprayAllDistances_ForceHoldTrigger' patched at 0x76AF5628E3BB (5 bytes).
+2026-07-28 02:43:50.236 +03:00 [INFO] plugin:Patches - Bot AI SprayAllDistances_ForceHoldTrigger: applied.
+2026-07-28 02:43:50.267 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_DodgeChance100_Always': signature not found.
+2026-07-28 02:43:50.267 +03:00 [EROR] plugin:Patches - Bot AI AttackState_DodgeChance100_Always: FAILED.
+2026-07-28 02:43:50.296 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_RetreatOnSniper_Disable': signature not found.
+2026-07-28 02:43:50.297 +03:00 [EROR] plugin:Patches - Bot AI AttackState_RetreatOnSniper_Disable: FAILED.
+2026-07-28 02:43:50.326 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_SkipSniperSpreadCheck': signature not found.
+2026-07-28 02:43:50.327 +03:00 [EROR] plugin:Patches - Bot AI AttackState_SkipSniperSpreadCheck: FAILED.
+2026-07-28 02:43:50.328 +03:00 [INFO] plugin:Patches - Bot AI 'AllSkill_KeepMoving_WhenSeeSniper' patched at 0x76AF5620CB8A (2 bytes).
+2026-07-28 02:43:50.328 +03:00 [INFO] plugin:Patches - Bot AI AllSkill_KeepMoving_WhenSeeSniper: applied.
+2026-07-28 02:43:50.336 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_CanStrafe_jne': signature not found.
+2026-07-28 02:43:50.337 +03:00 [EROR] plugin:Patches - Bot AI AttackState_CanStrafe_jne: FAILED.
+2026-07-28 02:43:50.347 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_DodgeDuringReload': signature not found.
+2026-07-28 02:43:50.347 +03:00 [EROR] plugin:Patches - Bot AI AttackState_DodgeDuringReload: FAILED.
+2026-07-28 02:43:50.349 +03:00 [INFO] plugin:Patches - Bot AI 'SniperCrouchDodge_jb' patched at 0x76AF5628C98F (6 bytes).
+2026-07-28 02:43:50.349 +03:00 [INFO] plugin:Patches - Bot AI SniperCrouchDodge_jb: applied.
+2026-07-28 02:43:50.353 +03:00 [INFO] plugin:Patches - Bot AI 'SniperDodge_SkipIsSniper_DodgeA' patched at 0x76AF5628CE2A (6 bytes).
+2026-07-28 02:43:50.353 +03:00 [INFO] plugin:Patches - Bot AI SniperDodge_SkipIsSniper_DodgeA: applied.
+2026-07-28 02:43:50.358 +03:00 [INFO] plugin:Patches - Bot AI 'LowSKill_JumpChance0' patched at 0x76AF56A5E1CD (2 bytes).
+2026-07-28 02:43:50.358 +03:00 [INFO] plugin:Patches - Bot AI LowSKill_JumpChance0: applied.
+2026-07-28 02:43:50.369 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_SkipIsMovingGate': signature not found.
+2026-07-28 02:43:50.370 +03:00 [EROR] plugin:Patches - Bot AI Vision_SkipIsMovingGate: FAILED.
+2026-07-28 02:43:50.379 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_AlwaysEnterApproachBody': signature not found.
+2026-07-28 02:43:50.379 +03:00 [EROR] plugin:Patches - Bot AI Vision_AlwaysEnterApproachBody: FAILED.
+2026-07-28 02:43:50.390 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_AlwaysWatchApproachPoints': signature not found.
+2026-07-28 02:43:50.390 +03:00 [EROR] plugin:Patches - Bot AI Vision_AlwaysWatchApproachPoints: FAILED.
+2026-07-28 02:43:50.402 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipSkillCheck': signature not found.
+2026-07-28 02:43:50.402 +03:00 [EROR] plugin:Patches - Bot AI Vision_ApproachBody_SkipSkillCheck: FAILED.
+2026-07-28 02:43:50.433 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipHidingSpotCheck': signature not found.
+2026-07-28 02:43:50.434 +03:00 [EROR] plugin:Patches - Bot AI Vision_ApproachBody_SkipHidingSpotCheck: FAILED.
+2026-07-28 02:43:50.435 +03:00 [INFO] plugin:Patches - Bot AI 'IsNoticable_AlwaysTrue' patched at 0x76AF561E2B40 (3 bytes).
+2026-07-28 02:43:50.435 +03:00 [INFO] plugin:Patches - Bot AI IsNoticable_AlwaysTrue: applied.
+2026-07-28 02:43:50.464 +03:00 [EROR] plugin:Patches - Bot AI 'InViewCone_RemoveOuterFOV': signature not found.
+2026-07-28 02:43:50.465 +03:00 [EROR] plugin:Patches - Bot AI InViewCone_RemoveOuterFOV: FAILED.
+2026-07-28 02:43:50.492 +03:00 [EROR] plugin:Patches - Bot AI 'InViewCone_RemoveInnerFOV': signature not found.
+2026-07-28 02:43:50.492 +03:00 [EROR] plugin:Patches - Bot AI InViewCone_RemoveInnerFOV: FAILED.
+2026-07-28 02:43:50.493 +03:00 [INFO] plugin:Patches - Bot AI 'InvestigateNoise_SkipSelfDefenseCheck' patched at 0x76AF5629B0C4 (2 bytes).
+2026-07-28 02:43:50.493 +03:00 [INFO] plugin:Patches - Bot AI InvestigateNoise_SkipSelfDefenseCheck: applied.
+2026-07-28 02:43:50.504 +03:00 [EROR] plugin:Patches - Bot AI 'OnAudibleEvent_GlobalHearRange': signature not found.
+2026-07-28 02:43:50.505 +03:00 [EROR] plugin:Patches - Bot AI OnAudibleEvent_GlobalHearRange: FAILED.
+2026-07-28 02:43:50.536 +03:00 [EROR] plugin:Patches - Bot AI 'TBot_BombsiteSearch_UseKnownPlantedSite': signature not found.
+2026-07-28 02:43:50.536 +03:00 [EROR] plugin:Patches - Bot AI TBot_BombsiteSearch_UseKnownPlantedSite: FAILED.
+2026-07-28 02:43:50.538 +03:00 [INFO] plugin:Patches - Bot AI 'BombPickup_CT_GlobalHearRange' patched at 0x76AF562828E1 (2 bytes).
+2026-07-28 02:43:50.538 +03:00 [INFO] plugin:Patches - Bot AI BombPickup_CT_GlobalHearRange: applied.
+2026-07-28 02:43:50.539 +03:00 [INFO] plugin:Patches - Bot AI 'BombBeep_CT_GlobalHearRange' patched at 0x76AF561EBE89 (6 bytes).
+2026-07-28 02:43:50.539 +03:00 [INFO] plugin:Patches - Bot AI BombBeep_CT_GlobalHearRange: applied.
+2026-07-28 02:43:50.569 +03:00 [EROR] plugin:Patches - Bot AI 'OnBombPlanted_AllBotsLearnSite': signature not found.
+2026-07-28 02:43:50.569 +03:00 [EROR] plugin:Patches - Bot AI OnBombPlanted_AllBotsLearnSite: FAILED.
+2026-07-28 02:43:50.572 +03:00 [INFO] plugin:Patches - Bot AI 'CT_Defuse_EngageAndInvestigate' patched at 0x76AF56285F1E (5 bytes).
+2026-07-28 02:43:50.572 +03:00 [INFO] plugin:Patches - Bot AI CT_Defuse_EngageAndInvestigate: applied.
+2026-07-28 02:43:50.581 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBombState_OnUpdate_EngageAndInvestigate': signature not found.
+2026-07-28 02:43:50.582 +03:00 [EROR] plugin:Patches - Bot AI DefuseBombState_OnUpdate_EngageAndInvestigate: FAILED.
+2026-07-28 02:43:50.592 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBombState_OnEnter_EngageAndInvestigate': signature not found.
+2026-07-28 02:43:50.592 +03:00 [EROR] plugin:Patches - Bot AI DefuseBombState_OnEnter_EngageAndInvestigate: FAILED.
+2026-07-28 02:43:50.622 +03:00 [EROR] plugin:Patches - Bot AI 'FlashbangAvoidance_Disable': signature not found.
+2026-07-28 02:43:50.622 +03:00 [EROR] plugin:Patches - Bot AI FlashbangAvoidance_Disable: FAILED.
+2026-07-28 02:43:50.622 +03:00 [INFO] plugin:Patches - Bot AI Applied 18/40 patches.
+2026-07-28 03:03:50.449 +03:00 [INFO] plugin:Patches - Bot AI Bot AI Patches loading...
+2026-07-28 03:03:50.468 +03:00 [INFO] plugin:Patches - Bot AI 'HasVisitedEnemySpawn' patched at 0x709082DD79A0 (7 bytes).
+2026-07-28 03:03:50.468 +03:00 [INFO] plugin:Patches - Bot AI HasVisitedEnemySpawn: applied.
+2026-07-28 03:03:50.472 +03:00 [INFO] plugin:Patches - Bot AI 'GameState_Reset' patched at 0x709082A9E1EE (8 bytes).
+2026-07-28 03:03:50.473 +03:00 [INFO] plugin:Patches - Bot AI GameState_Reset: applied.
+2026-07-28 03:03:50.475 +03:00 [INFO] plugin:Patches - Bot AI 'Idle_IsSafeAlwaysFalse' patched at 0x7090822872C2 (2 bytes).
+2026-07-28 03:03:50.476 +03:00 [INFO] plugin:Patches - Bot AI Idle_IsSafeAlwaysFalse: applied.
+2026-07-28 03:03:50.485 +03:00 [EROR] plugin:Patches - Bot AI 'EscapeFromBomb_OnEnter_NoEquipKnife': signature not found.
+2026-07-28 03:03:50.485 +03:00 [EROR] plugin:Patches - Bot AI EscapeFromBomb_OnEnter_NoEquipKnife: FAILED.
+2026-07-28 03:03:50.488 +03:00 [INFO] plugin:Patches - Bot AI 'EscapeFromBomb_OnUpdate_NoEquipKnife' patched at 0x709082284119 (5 bytes).
+2026-07-28 03:03:50.488 +03:00 [INFO] plugin:Patches - Bot AI EscapeFromBomb_OnUpdate_NoEquipKnife: applied.
+2026-07-28 03:03:50.497 +03:00 [EROR] plugin:Patches - Bot AI 'EscapeFromFlames_OnEnter_NoEquipKnife': signature not found.
+2026-07-28 03:03:50.497 +03:00 [EROR] plugin:Patches - Bot AI EscapeFromFlames_OnEnter_NoEquipKnife: FAILED.
+2026-07-28 03:03:50.500 +03:00 [INFO] plugin:Patches - Bot AI 'PlantBombLookAtPriorityLow' patched at 0x709082280BEF (5 bytes).
+2026-07-28 03:03:50.500 +03:00 [INFO] plugin:Patches - Bot AI PlantBombLookAtPriorityLow: applied.
+2026-07-28 03:03:50.502 +03:00 [INFO] plugin:Patches - Bot AI 'DefuseBombLookAtPriorityLow' patched at 0x709082282698 (5 bytes).
+2026-07-28 03:03:50.502 +03:00 [INFO] plugin:Patches - Bot AI DefuseBombLookAtPriorityLow: applied.
+2026-07-28 03:03:50.522 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBomb_SkipIsVisibleCheck': signature not found.
+2026-07-28 03:03:50.522 +03:00 [EROR] plugin:Patches - Bot AI DefuseBomb_SkipIsVisibleCheck: FAILED.
+2026-07-28 03:03:50.541 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_SkipFireRateCheck': signature not found.
+2026-07-28 03:03:50.541 +03:00 [EROR] plugin:Patches - Bot AI AttackState_SkipFireRateCheck: FAILED.
+2026-07-28 03:03:50.543 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipSteadyFireShortcut' patched at 0x70908228DE67 (6 bytes).
+2026-07-28 03:03:50.543 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipSteadyFireShortcut: applied.
+2026-07-28 03:03:50.544 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipZoomFireShortcut' patched at 0x70908228E19E (6 bytes).
+2026-07-28 03:03:50.544 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipZoomFireShortcut: applied.
+2026-07-28 03:03:50.546 +03:00 [INFO] plugin:Patches - Bot AI 'SprayAllDistances_ForceHoldTrigger' patched at 0x70908228E3BB (5 bytes).
+2026-07-28 03:03:50.546 +03:00 [INFO] plugin:Patches - Bot AI SprayAllDistances_ForceHoldTrigger: applied.
+2026-07-28 03:03:50.575 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_DodgeChance100_Always': signature not found.
+2026-07-28 03:03:50.575 +03:00 [EROR] plugin:Patches - Bot AI AttackState_DodgeChance100_Always: FAILED.
+2026-07-28 03:03:50.604 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_RetreatOnSniper_Disable': signature not found.
+2026-07-28 03:03:50.604 +03:00 [EROR] plugin:Patches - Bot AI AttackState_RetreatOnSniper_Disable: FAILED.
+2026-07-28 03:03:50.634 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_SkipSniperSpreadCheck': signature not found.
+2026-07-28 03:03:50.634 +03:00 [EROR] plugin:Patches - Bot AI AttackState_SkipSniperSpreadCheck: FAILED.
+2026-07-28 03:03:50.636 +03:00 [INFO] plugin:Patches - Bot AI 'AllSkill_KeepMoving_WhenSeeSniper' patched at 0x70908220CB8A (2 bytes).
+2026-07-28 03:03:50.636 +03:00 [INFO] plugin:Patches - Bot AI AllSkill_KeepMoving_WhenSeeSniper: applied.
+2026-07-28 03:03:50.644 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_CanStrafe_jne': signature not found.
+2026-07-28 03:03:50.644 +03:00 [EROR] plugin:Patches - Bot AI AttackState_CanStrafe_jne: FAILED.
+2026-07-28 03:03:50.655 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_DodgeDuringReload': signature not found.
+2026-07-28 03:03:50.655 +03:00 [EROR] plugin:Patches - Bot AI AttackState_DodgeDuringReload: FAILED.
+2026-07-28 03:03:50.657 +03:00 [INFO] plugin:Patches - Bot AI 'SniperCrouchDodge_jb' patched at 0x70908228C98F (6 bytes).
+2026-07-28 03:03:50.657 +03:00 [INFO] plugin:Patches - Bot AI SniperCrouchDodge_jb: applied.
+2026-07-28 03:03:50.660 +03:00 [INFO] plugin:Patches - Bot AI 'SniperDodge_SkipIsSniper_DodgeA' patched at 0x70908228CE2A (6 bytes).
+2026-07-28 03:03:50.660 +03:00 [INFO] plugin:Patches - Bot AI SniperDodge_SkipIsSniper_DodgeA: applied.
+2026-07-28 03:03:50.665 +03:00 [INFO] plugin:Patches - Bot AI 'LowSKill_JumpChance0' patched at 0x709082A5E1CD (2 bytes).
+2026-07-28 03:03:50.665 +03:00 [INFO] plugin:Patches - Bot AI LowSKill_JumpChance0: applied.
+2026-07-28 03:03:50.677 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_SkipIsMovingGate': signature not found.
+2026-07-28 03:03:50.678 +03:00 [EROR] plugin:Patches - Bot AI Vision_SkipIsMovingGate: FAILED.
+2026-07-28 03:03:50.686 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_AlwaysEnterApproachBody': signature not found.
+2026-07-28 03:03:50.687 +03:00 [EROR] plugin:Patches - Bot AI Vision_AlwaysEnterApproachBody: FAILED.
+2026-07-28 03:03:50.697 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_AlwaysWatchApproachPoints': signature not found.
+2026-07-28 03:03:50.698 +03:00 [EROR] plugin:Patches - Bot AI Vision_AlwaysWatchApproachPoints: FAILED.
+2026-07-28 03:03:50.708 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipSkillCheck': signature not found.
+2026-07-28 03:03:50.708 +03:00 [EROR] plugin:Patches - Bot AI Vision_ApproachBody_SkipSkillCheck: FAILED.
+2026-07-28 03:03:50.739 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipHidingSpotCheck': signature not found.
+2026-07-28 03:03:50.739 +03:00 [EROR] plugin:Patches - Bot AI Vision_ApproachBody_SkipHidingSpotCheck: FAILED.
+2026-07-28 03:03:50.740 +03:00 [INFO] plugin:Patches - Bot AI 'IsNoticable_AlwaysTrue' patched at 0x7090821E2B40 (3 bytes).
+2026-07-28 03:03:50.740 +03:00 [INFO] plugin:Patches - Bot AI IsNoticable_AlwaysTrue: applied.
+2026-07-28 03:03:50.769 +03:00 [EROR] plugin:Patches - Bot AI 'InViewCone_RemoveOuterFOV': signature not found.
+2026-07-28 03:03:50.769 +03:00 [EROR] plugin:Patches - Bot AI InViewCone_RemoveOuterFOV: FAILED.
+2026-07-28 03:03:50.795 +03:00 [EROR] plugin:Patches - Bot AI 'InViewCone_RemoveInnerFOV': signature not found.
+2026-07-28 03:03:50.795 +03:00 [EROR] plugin:Patches - Bot AI InViewCone_RemoveInnerFOV: FAILED.
+2026-07-28 03:03:50.796 +03:00 [INFO] plugin:Patches - Bot AI 'InvestigateNoise_SkipSelfDefenseCheck' patched at 0x70908229B0C4 (2 bytes).
+2026-07-28 03:03:50.796 +03:00 [INFO] plugin:Patches - Bot AI InvestigateNoise_SkipSelfDefenseCheck: applied.
+2026-07-28 03:03:50.806 +03:00 [EROR] plugin:Patches - Bot AI 'OnAudibleEvent_GlobalHearRange': signature not found.
+2026-07-28 03:03:50.806 +03:00 [EROR] plugin:Patches - Bot AI OnAudibleEvent_GlobalHearRange: FAILED.
+2026-07-28 03:03:50.835 +03:00 [EROR] plugin:Patches - Bot AI 'TBot_BombsiteSearch_UseKnownPlantedSite': signature not found.
+2026-07-28 03:03:50.835 +03:00 [EROR] plugin:Patches - Bot AI TBot_BombsiteSearch_UseKnownPlantedSite: FAILED.
+2026-07-28 03:03:50.836 +03:00 [INFO] plugin:Patches - Bot AI 'BombPickup_CT_GlobalHearRange' patched at 0x7090822828E1 (2 bytes).
+2026-07-28 03:03:50.837 +03:00 [INFO] plugin:Patches - Bot AI BombPickup_CT_GlobalHearRange: applied.
+2026-07-28 03:03:50.837 +03:00 [INFO] plugin:Patches - Bot AI 'BombBeep_CT_GlobalHearRange' patched at 0x7090821EBE89 (6 bytes).
+2026-07-28 03:03:50.838 +03:00 [INFO] plugin:Patches - Bot AI BombBeep_CT_GlobalHearRange: applied.
+2026-07-28 03:03:50.868 +03:00 [EROR] plugin:Patches - Bot AI 'OnBombPlanted_AllBotsLearnSite': signature not found.
+2026-07-28 03:03:50.868 +03:00 [EROR] plugin:Patches - Bot AI OnBombPlanted_AllBotsLearnSite: FAILED.
+2026-07-28 03:03:50.871 +03:00 [INFO] plugin:Patches - Bot AI 'CT_Defuse_EngageAndInvestigate' patched at 0x709082285F1E (5 bytes).
+2026-07-28 03:03:50.871 +03:00 [INFO] plugin:Patches - Bot AI CT_Defuse_EngageAndInvestigate: applied.
+2026-07-28 03:03:50.880 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBombState_OnUpdate_EngageAndInvestigate': signature not found.
+2026-07-28 03:03:50.880 +03:00 [EROR] plugin:Patches - Bot AI DefuseBombState_OnUpdate_EngageAndInvestigate: FAILED.
+2026-07-28 03:03:50.891 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBombState_OnEnter_EngageAndInvestigate': signature not found.
+2026-07-28 03:03:50.891 +03:00 [EROR] plugin:Patches - Bot AI DefuseBombState_OnEnter_EngageAndInvestigate: FAILED.
+2026-07-28 03:03:50.920 +03:00 [EROR] plugin:Patches - Bot AI 'FlashbangAvoidance_Disable': signature not found.
+2026-07-28 03:03:50.920 +03:00 [EROR] plugin:Patches - Bot AI FlashbangAvoidance_Disable: FAILED.
+2026-07-28 03:03:50.921 +03:00 [INFO] plugin:Patches - Bot AI Applied 18/40 patches.

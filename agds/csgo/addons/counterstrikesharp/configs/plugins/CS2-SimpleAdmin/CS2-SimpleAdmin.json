@@ -237,11 +237,6 @@
         },
         {
             "Flag": "@css/root",
-            "DisplayName": "Enable/Disable Moon Mode",
-            "Command": "css_agds_moon_mode"
-        },
-        {
-            "Flag": "@css/root",
             "DisplayName": "Bot Add (T)",
             "Command": "bot_add_t"
         },
@@ -259,6 +254,21 @@
             "Flag": "@css/root",
             "DisplayName": "Restart Game",
             "Command": "mp_restartgame 1"
+        },
+        {
+            "Flag": "@css/root",
+            "DisplayName": "Bot Nades Less",
+            "Command": "ndls"
+        },
+        {
+            "Flag": "@css/root",
+            "DisplayName": "Bot Nades Off",
+            "Command": "ndoff"
+        },
+        {
+            "Flag": "@css/root",
+            "DisplayName": "Enable/Disable Moon Mode",
+            "Command": "css_agds_moon_mode"
         },
         {
             "Flag": "@css/root",

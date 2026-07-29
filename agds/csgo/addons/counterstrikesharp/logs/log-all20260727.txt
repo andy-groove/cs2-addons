@@ -1,0 +1,1260 @@
+2026-07-27 21:33:13.882 +03:00 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+2026-07-27 21:33:13.952 +03:00 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+2026-07-27 21:33:13.955 +03:00 [INFO] (cssharp:GameDataProvider) Successfully loaded 46 game data entries from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+2026-07-27 21:33:13.956 +03:00 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admins.json
+2026-07-27 21:33:13.957 +03:00 [WARN] (cssharp:AdminManager) Admin data file not found. Skipping admin data load.
+2026-07-27 21:33:13.957 +03:00 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+2026-07-27 21:33:13.958 +03:00 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+2026-07-27 21:33:14.157 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAimImprover
+2026-07-27 21:33:14.178 +03:00 [INFO] plugin:BotAimImprover [BotAimImprover] Loaded (Linux). PickNewAimSpot=0x00007656B37D99C0
+2026-07-27 21:33:14.183 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotAimImprover
+2026-07-27 21:33:14.202 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotRandomizer
+2026-07-27 21:33:14.312 +03:00 [INFO] plugin:BotRandomizer [BotRandomizer] Catalog loaded: 35 weapons, 1456 weapon paints, 10565 stickers, 81 charms; 158 charm positions for 16 weapons
+2026-07-27 21:33:14.428 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotRandomizer
+2026-07-27 21:33:14.433 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RayTraceImpl
+2026-07-27 21:33:14.434 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RayTraceImpl
+2026-07-27 21:33:14.439 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-07-27 21:33:14.442 +03:00 [INFO] plugin:Patches - Bot AI Bot AI Patches loading...
+2026-07-27 21:33:14.459 +03:00 [INFO] plugin:Patches - Bot AI 'HasVisitedEnemySpawn' patched at 0x7656C6DD79A0 (7 bytes).
+2026-07-27 21:33:14.460 +03:00 [INFO] plugin:Patches - Bot AI HasVisitedEnemySpawn: applied.
+2026-07-27 21:33:14.463 +03:00 [INFO] plugin:Patches - Bot AI 'GameState_Reset' patched at 0x7656C6A9E1EE (8 bytes).
+2026-07-27 21:33:14.464 +03:00 [INFO] plugin:Patches - Bot AI GameState_Reset: applied.
+2026-07-27 21:33:14.467 +03:00 [INFO] plugin:Patches - Bot AI 'Idle_IsSafeAlwaysFalse' patched at 0x7656C62872C2 (2 bytes).
+2026-07-27 21:33:14.467 +03:00 [INFO] plugin:Patches - Bot AI Idle_IsSafeAlwaysFalse: applied.
+2026-07-27 21:33:14.468 +03:00 [INFO] plugin:Patches - Bot AI 'EscapeFromBomb_OnEnter_NoEquipKnife' patched at 0x7656C628E451 (5 bytes).
+2026-07-27 21:33:14.468 +03:00 [INFO] plugin:Patches - Bot AI EscapeFromBomb_OnEnter_NoEquipKnife: applied.
+2026-07-27 21:33:14.471 +03:00 [INFO] plugin:Patches - Bot AI 'EscapeFromBomb_OnUpdate_NoEquipKnife' patched at 0x7656C6284119 (5 bytes).
+2026-07-27 21:33:14.471 +03:00 [INFO] plugin:Patches - Bot AI EscapeFromBomb_OnUpdate_NoEquipKnife: applied.
+2026-07-27 21:33:14.472 +03:00 [INFO] plugin:Patches - Bot AI 'EscapeFromFlames_OnEnter_NoEquipKnife' patched at 0x7656C628E533 (5 bytes).
+2026-07-27 21:33:14.472 +03:00 [INFO] plugin:Patches - Bot AI EscapeFromFlames_OnEnter_NoEquipKnife: applied.
+2026-07-27 21:33:14.475 +03:00 [INFO] plugin:Patches - Bot AI 'PlantBombLookAtPriorityLow' patched at 0x7656C6280BEF (5 bytes).
+2026-07-27 21:33:14.475 +03:00 [INFO] plugin:Patches - Bot AI PlantBombLookAtPriorityLow: applied.
+2026-07-27 21:33:14.477 +03:00 [INFO] plugin:Patches - Bot AI 'DefuseBombLookAtPriorityLow' patched at 0x7656C6282698 (5 bytes).
+2026-07-27 21:33:14.477 +03:00 [INFO] plugin:Patches - Bot AI DefuseBombLookAtPriorityLow: applied.
+2026-07-27 21:33:14.479 +03:00 [INFO] plugin:Patches - Bot AI 'DefuseBomb_SkipIsVisibleCheck' patched at 0x7656C628335A (6 bytes).
+2026-07-27 21:33:14.479 +03:00 [INFO] plugin:Patches - Bot AI DefuseBomb_SkipIsVisibleCheck: applied.
+2026-07-27 21:33:14.479 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipFireRateCheck' patched at 0x7656C6063841 (6 bytes).
+2026-07-27 21:33:14.480 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipFireRateCheck: applied.
+2026-07-27 21:33:14.480 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipSteadyFireShortcut' patched at 0x7656C628DE67 (6 bytes).
+2026-07-27 21:33:14.481 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipSteadyFireShortcut: applied.
+2026-07-27 21:33:14.482 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipZoomFireShortcut' patched at 0x7656C628E19E (6 bytes).
+2026-07-27 21:33:14.482 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipZoomFireShortcut: applied.
+2026-07-27 21:33:14.483 +03:00 [INFO] plugin:Patches - Bot AI 'SprayAllDistances_ForceHoldTrigger' patched at 0x7656C628E3BB (5 bytes).
+2026-07-27 21:33:14.483 +03:00 [INFO] plugin:Patches - Bot AI SprayAllDistances_ForceHoldTrigger: applied.
+2026-07-27 21:33:14.486 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_DodgeChance100_Always' patched at 0x7656C628CB12 (6 bytes).
+2026-07-27 21:33:14.486 +03:00 [INFO] plugin:Patches - Bot AI AttackState_DodgeChance100_Always: applied.
+2026-07-27 21:33:14.489 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_RetreatOnSniper_Disable' patched at 0x7656C628DC87 (2 bytes).
+2026-07-27 21:33:14.489 +03:00 [INFO] plugin:Patches - Bot AI AttackState_RetreatOnSniper_Disable: applied.
+2026-07-27 21:33:14.491 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipSniperSpreadCheck' patched at 0x7656C628E1C8 (6 bytes).
+2026-07-27 21:33:14.491 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipSniperSpreadCheck: applied.
+2026-07-27 21:33:14.492 +03:00 [INFO] plugin:Patches - Bot AI 'AllSkill_KeepMoving_WhenSeeSniper' patched at 0x7656C620CB8A (2 bytes).
+2026-07-27 21:33:14.492 +03:00 [INFO] plugin:Patches - Bot AI AllSkill_KeepMoving_WhenSeeSniper: applied.
+2026-07-27 21:33:14.493 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_CanStrafe_jne' patched at 0x7656C628D521 (2 bytes).
+2026-07-27 21:33:14.493 +03:00 [INFO] plugin:Patches - Bot AI AttackState_CanStrafe_jne: applied.
+2026-07-27 21:33:14.495 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_DodgeDuringReload' patched at 0x7656C628C9AE (6 bytes).
+2026-07-27 21:33:14.495 +03:00 [INFO] plugin:Patches - Bot AI AttackState_DodgeDuringReload: applied.
+2026-07-27 21:33:14.497 +03:00 [INFO] plugin:Patches - Bot AI 'SniperCrouchDodge_jb' patched at 0x7656C628C98F (6 bytes).
+2026-07-27 21:33:14.497 +03:00 [INFO] plugin:Patches - Bot AI SniperCrouchDodge_jb: applied.
+2026-07-27 21:33:14.500 +03:00 [INFO] plugin:Patches - Bot AI 'SniperDodge_SkipIsSniper_DodgeA' patched at 0x7656C628CE2A (6 bytes).
+2026-07-27 21:33:14.500 +03:00 [INFO] plugin:Patches - Bot AI SniperDodge_SkipIsSniper_DodgeA: applied.
+2026-07-27 21:33:14.505 +03:00 [INFO] plugin:Patches - Bot AI 'LowSKill_JumpChance0' patched at 0x7656C6A5E1CD (2 bytes).
+2026-07-27 21:33:14.505 +03:00 [INFO] plugin:Patches - Bot AI LowSKill_JumpChance0: applied.
+2026-07-27 21:33:14.507 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_SkipIsMovingGate' patched at 0x7656C628F066 (6 bytes).
+2026-07-27 21:33:14.507 +03:00 [INFO] plugin:Patches - Bot AI Vision_SkipIsMovingGate: applied.
+2026-07-27 21:33:14.510 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_AlwaysEnterApproachBody_Cave' patched at 0x7656C61F72CA (16 bytes).
+2026-07-27 21:33:14.510 +03:00 [INFO] plugin:Patches - Bot AI Vision_AlwaysEnterApproachBody_Cave: applied.
+2026-07-27 21:33:14.510 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_AlwaysEnterApproachBody' patched at 0x7656C61F7BB7 (6 bytes).
+2026-07-27 21:33:14.511 +03:00 [INFO] plugin:Patches - Bot AI Vision_AlwaysEnterApproachBody: applied.
+2026-07-27 21:33:14.511 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_AlwaysWatchApproachPoints_Cave' patched at 0x7656C620E8AA (16 bytes).
+2026-07-27 21:33:14.512 +03:00 [INFO] plugin:Patches - Bot AI Vision_AlwaysWatchApproachPoints_Cave: applied.
+2026-07-27 21:33:14.513 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_AlwaysWatchApproachPoints' patched at 0x7656C61F7525 (6 bytes).
+2026-07-27 21:33:14.513 +03:00 [INFO] plugin:Patches - Bot AI Vision_AlwaysWatchApproachPoints: applied.
+2026-07-27 21:33:14.515 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_AlwaysWatchApproachPoints_LoopEntry_Cave' patched at 0x7656C6214901 (32 bytes).
+2026-07-27 21:33:14.515 +03:00 [INFO] plugin:Patches - Bot AI Vision_AlwaysWatchApproachPoints_LoopEntry_Cave: applied.
+2026-07-27 21:33:14.516 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_AlwaysWatchApproachPoints_LoopEntry' patched at 0x7656C61F75B7 (11 bytes).
+2026-07-27 21:33:14.516 +03:00 [INFO] plugin:Patches - Bot AI Vision_AlwaysWatchApproachPoints_LoopEntry: applied.
+2026-07-27 21:33:14.518 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipHidingSpotCheck' patched at 0x7656C61F7B7A (6 bytes).
+2026-07-27 21:33:14.519 +03:00 [INFO] plugin:Patches - Bot AI Vision_ApproachBody_SkipHidingSpotCheck: applied.
+2026-07-27 21:33:14.519 +03:00 [INFO] plugin:Patches - Bot AI 'IsNoticable_AlwaysTrue' patched at 0x7656C61E2B40 (3 bytes).
+2026-07-27 21:33:14.519 +03:00 [INFO] plugin:Patches - Bot AI IsNoticable_AlwaysTrue: applied.
+2026-07-27 21:33:14.521 +03:00 [INFO] plugin:Patches - Bot AI 'InViewCone_RemoveOuterFOV' patched at 0x7656C61D7909 (2 bytes).
+2026-07-27 21:33:14.522 +03:00 [INFO] plugin:Patches - Bot AI InViewCone_RemoveOuterFOV: applied.
+2026-07-27 21:33:14.524 +03:00 [INFO] plugin:Patches - Bot AI 'InViewCone_RemoveInnerFOV' patched at 0x7656C61D7928 (3 bytes).
+2026-07-27 21:33:14.524 +03:00 [INFO] plugin:Patches - Bot AI InViewCone_RemoveInnerFOV: applied.
+2026-07-27 21:33:14.525 +03:00 [INFO] plugin:Patches - Bot AI 'InvestigateNoise_SkipSelfDefenseCheck' patched at 0x7656C629B0C4 (2 bytes).
+2026-07-27 21:33:14.525 +03:00 [INFO] plugin:Patches - Bot AI InvestigateNoise_SkipSelfDefenseCheck: applied.
+2026-07-27 21:33:14.526 +03:00 [INFO] plugin:Patches - Bot AI 'OnAudibleEvent_GlobalHearRange' patched at 0x7656C61F2FDA (6 bytes).
+2026-07-27 21:33:14.526 +03:00 [INFO] plugin:Patches - Bot AI OnAudibleEvent_GlobalHearRange: applied.
+2026-07-27 21:33:14.529 +03:00 [INFO] plugin:Patches - Bot AI 'TBot_BombsiteSearch_UseKnownPlantedSite' patched at 0x7656C628679F (5 bytes).
+2026-07-27 21:33:14.529 +03:00 [INFO] plugin:Patches - Bot AI TBot_BombsiteSearch_UseKnownPlantedSite: applied.
+2026-07-27 21:33:14.531 +03:00 [INFO] plugin:Patches - Bot AI 'BombPickup_CT_GlobalHearRange' patched at 0x7656C62828E1 (2 bytes).
+2026-07-27 21:33:14.531 +03:00 [INFO] plugin:Patches - Bot AI BombPickup_CT_GlobalHearRange: applied.
+2026-07-27 21:33:14.532 +03:00 [INFO] plugin:Patches - Bot AI 'BombBeep_CT_GlobalHearRange' patched at 0x7656C61EBE89 (6 bytes).
+2026-07-27 21:33:14.532 +03:00 [INFO] plugin:Patches - Bot AI BombBeep_CT_GlobalHearRange: applied.
+2026-07-27 21:33:14.535 +03:00 [INFO] plugin:Patches - Bot AI 'OnBombPlanted_AllBotsLearnSite' patched at 0x7656C620E39B (6 bytes).
+2026-07-27 21:33:14.535 +03:00 [INFO] plugin:Patches - Bot AI OnBombPlanted_AllBotsLearnSite: applied.
+2026-07-27 21:33:14.538 +03:00 [INFO] plugin:Patches - Bot AI 'CT_Defuse_EngageAndInvestigate' patched at 0x7656C6285F1E (5 bytes).
+2026-07-27 21:33:14.538 +03:00 [INFO] plugin:Patches - Bot AI CT_Defuse_EngageAndInvestigate: applied.
+2026-07-27 21:33:14.539 +03:00 [INFO] plugin:Patches - Bot AI 'DefuseBombState_OnUpdate_EngageAndInvestigate' patched at 0x7656C6282666 (5 bytes).
+2026-07-27 21:33:14.539 +03:00 [INFO] plugin:Patches - Bot AI DefuseBombState_OnUpdate_EngageAndInvestigate: applied.
+2026-07-27 21:33:14.540 +03:00 [INFO] plugin:Patches - Bot AI 'DefuseBombState_OnEnter_EngageAndInvestigate' patched at 0x7656C627FAAA (5 bytes).
+2026-07-27 21:33:14.540 +03:00 [INFO] plugin:Patches - Bot AI DefuseBombState_OnEnter_EngageAndInvestigate: applied.
+2026-07-27 21:33:14.543 +03:00 [INFO] plugin:Patches - Bot AI 'FlashbangAvoidance_Disable' patched at 0x7656C620C594 (14 bytes).
+2026-07-27 21:33:14.543 +03:00 [INFO] plugin:Patches - Bot AI FlashbangAvoidance_Disable: applied.
+2026-07-27 21:33:14.543 +03:00 [INFO] plugin:Patches - Bot AI Applied 43/43 patches.
+2026-07-27 21:33:14.543 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Patches - Bot AI
+2026-07-27 21:33:14.548 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotBuy
+2026-07-27 21:33:14.549 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotBuyPatch
+2026-07-27 21:33:14.562 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotState
+2026-07-27 21:33:14.568 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Smarter-Bot
+2026-07-27 21:33:14.572 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotControllerImpl
+2026-07-27 21:33:14.575 +03:00 [EROR] (cssharp:PluginContext) Failed to load plugin BotControllerImpl
+System.DllNotFoundException: Unable to load shared library 'BotController' or one of its dependencies. In order to help diagnose loading problems, consider using a tool like strace. If you're using glibc, consider setting the LD_DEBUG environment variable: 
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController: cannot open shared object file: No such file or directory
+
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerImpl.BotControllerPlugin.Load(Boolean hotReload)
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.Load(Boolean hotReload) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 236
+2026-07-27 21:33:14.581 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotControllerImpl
+2026-07-27 21:33:14.582 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotControllerImpl
+2026-07-27 21:33:14.586 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RoundDamageRecap
+2026-07-27 21:33:14.587 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RoundDamageRecap
+2026-07-27 21:33:14.591 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotHiderImpl
+2026-07-27 21:33:14.710 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotHiderImpl
+2026-07-27 21:33:14.716 +03:00 [INFO] (cssharp:PluginContext) Loading plugin NadeSystem
+2026-07-27 21:33:14.772 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin NadeSystem
+2026-07-27 21:33:14.828 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.InvalidOperationException: Nullable object must have a value.
+   at RayTraceImpl.NativeBridge.Initialize() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 173
+   at RayTraceImpl.RayTraceImpl.OnMetamodAllPluginsLoaded() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 51
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.BasePlugin.<>c__DisplayClass56_0`1.<RegisterListener>b__2(ScriptContext context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/BasePlugin.cs:line 305
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 86
+2026-07-27 21:34:54.596 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin Patches - Bot AI
+2026-07-27 21:34:54.596 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin Patches - Bot AI
+2026-07-27 21:34:54.597 +03:00 [INFO] plugin:Patches - Bot AI Bot AI Patches unloading...
+2026-07-27 21:34:54.597 +03:00 [INFO] plugin:Patches - Bot AI All patches restored.
+2026-07-27 21:34:54.598 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin Patches - Bot AI
+2026-07-27 21:34:54.600 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-07-27 21:34:54.603 +03:00 [INFO] plugin:Patches - Bot AI Bot AI Patches loading...
+2026-07-27 21:34:54.618 +03:00 [INFO] plugin:Patches - Bot AI 'HasVisitedEnemySpawn' patched at 0x7656C6DD79A0 (7 bytes).
+2026-07-27 21:34:54.619 +03:00 [INFO] plugin:Patches - Bot AI HasVisitedEnemySpawn: applied.
+2026-07-27 21:34:54.623 +03:00 [INFO] plugin:Patches - Bot AI 'GameState_Reset' patched at 0x7656C6A9E1EE (8 bytes).
+2026-07-27 21:34:54.623 +03:00 [INFO] plugin:Patches - Bot AI GameState_Reset: applied.
+2026-07-27 21:34:54.626 +03:00 [INFO] plugin:Patches - Bot AI 'Idle_IsSafeAlwaysFalse' patched at 0x7656C62872C2 (2 bytes).
+2026-07-27 21:34:54.626 +03:00 [INFO] plugin:Patches - Bot AI Idle_IsSafeAlwaysFalse: applied.
+2026-07-27 21:34:54.627 +03:00 [INFO] plugin:Patches - Bot AI 'EscapeFromBomb_OnEnter_NoEquipKnife' patched at 0x7656C628E451 (5 bytes).
+2026-07-27 21:34:54.627 +03:00 [INFO] plugin:Patches - Bot AI EscapeFromBomb_OnEnter_NoEquipKnife: applied.
+2026-07-27 21:34:54.630 +03:00 [INFO] plugin:Patches - Bot AI 'EscapeFromBomb_OnUpdate_NoEquipKnife' patched at 0x7656C6284119 (5 bytes).
+2026-07-27 21:34:54.630 +03:00 [INFO] plugin:Patches - Bot AI EscapeFromBomb_OnUpdate_NoEquipKnife: applied.
+2026-07-27 21:34:54.631 +03:00 [INFO] plugin:Patches - Bot AI 'EscapeFromFlames_OnEnter_NoEquipKnife' patched at 0x7656C628E533 (5 bytes).
+2026-07-27 21:34:54.631 +03:00 [INFO] plugin:Patches - Bot AI EscapeFromFlames_OnEnter_NoEquipKnife: applied.
+2026-07-27 21:34:54.635 +03:00 [INFO] plugin:Patches - Bot AI 'PlantBombLookAtPriorityLow' patched at 0x7656C6280BEF (5 bytes).
+2026-07-27 21:34:54.635 +03:00 [INFO] plugin:Patches - Bot AI PlantBombLookAtPriorityLow: applied.
+2026-07-27 21:34:54.636 +03:00 [INFO] plugin:Patches - Bot AI 'DefuseBombLookAtPriorityLow' patched at 0x7656C6282698 (5 bytes).
+2026-07-27 21:34:54.636 +03:00 [INFO] plugin:Patches - Bot AI DefuseBombLookAtPriorityLow: applied.
+2026-07-27 21:34:54.638 +03:00 [INFO] plugin:Patches - Bot AI 'DefuseBomb_SkipIsVisibleCheck' patched at 0x7656C628335A (6 bytes).
+2026-07-27 21:34:54.639 +03:00 [INFO] plugin:Patches - Bot AI DefuseBomb_SkipIsVisibleCheck: applied.
+2026-07-27 21:34:54.639 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipFireRateCheck' patched at 0x7656C6063841 (6 bytes).
+2026-07-27 21:34:54.639 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipFireRateCheck: applied.
+2026-07-27 21:34:54.640 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipSteadyFireShortcut' patched at 0x7656C628DE67 (6 bytes).
+2026-07-27 21:34:54.640 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipSteadyFireShortcut: applied.
+2026-07-27 21:34:54.641 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipZoomFireShortcut' patched at 0x7656C628E19E (6 bytes).
+2026-07-27 21:34:54.641 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipZoomFireShortcut: applied.
+2026-07-27 21:34:54.642 +03:00 [INFO] plugin:Patches - Bot AI 'SprayAllDistances_ForceHoldTrigger' patched at 0x7656C628E3BB (5 bytes).
+2026-07-27 21:34:54.643 +03:00 [INFO] plugin:Patches - Bot AI SprayAllDistances_ForceHoldTrigger: applied.
+2026-07-27 21:34:54.646 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_DodgeChance100_Always' patched at 0x7656C628CB12 (6 bytes).
+2026-07-27 21:34:54.646 +03:00 [INFO] plugin:Patches - Bot AI AttackState_DodgeChance100_Always: applied.
+2026-07-27 21:34:54.649 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_RetreatOnSniper_Disable' patched at 0x7656C628DC87 (2 bytes).
+2026-07-27 21:34:54.649 +03:00 [INFO] plugin:Patches - Bot AI AttackState_RetreatOnSniper_Disable: applied.
+2026-07-27 21:34:54.650 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipSniperSpreadCheck' patched at 0x7656C628E1C8 (6 bytes).
+2026-07-27 21:34:54.650 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipSniperSpreadCheck: applied.
+2026-07-27 21:34:54.652 +03:00 [INFO] plugin:Patches - Bot AI 'AllSkill_KeepMoving_WhenSeeSniper' patched at 0x7656C620CB8A (2 bytes).
+2026-07-27 21:34:54.652 +03:00 [INFO] plugin:Patches - Bot AI AllSkill_KeepMoving_WhenSeeSniper: applied.
+2026-07-27 21:34:54.653 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_CanStrafe_jne' patched at 0x7656C628D521 (2 bytes).
+2026-07-27 21:34:54.653 +03:00 [INFO] plugin:Patches - Bot AI AttackState_CanStrafe_jne: applied.
+2026-07-27 21:34:54.655 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_DodgeDuringReload' patched at 0x7656C628C9AE (6 bytes).
+2026-07-27 21:34:54.655 +03:00 [INFO] plugin:Patches - Bot AI AttackState_DodgeDuringReload: applied.
+2026-07-27 21:34:54.657 +03:00 [INFO] plugin:Patches - Bot AI 'SniperCrouchDodge_jb' patched at 0x7656C628C98F (6 bytes).
+2026-07-27 21:34:54.657 +03:00 [INFO] plugin:Patches - Bot AI SniperCrouchDodge_jb: applied.
+2026-07-27 21:34:54.660 +03:00 [INFO] plugin:Patches - Bot AI 'SniperDodge_SkipIsSniper_DodgeA' patched at 0x7656C628CE2A (6 bytes).
+2026-07-27 21:34:54.660 +03:00 [INFO] plugin:Patches - Bot AI SniperDodge_SkipIsSniper_DodgeA: applied.
+2026-07-27 21:34:54.665 +03:00 [INFO] plugin:Patches - Bot AI 'LowSKill_JumpChance0' patched at 0x7656C6A5E1CD (2 bytes).
+2026-07-27 21:34:54.665 +03:00 [INFO] plugin:Patches - Bot AI LowSKill_JumpChance0: applied.
+2026-07-27 21:34:54.666 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_SkipIsMovingGate' patched at 0x7656C628F066 (6 bytes).
+2026-07-27 21:34:54.666 +03:00 [INFO] plugin:Patches - Bot AI Vision_SkipIsMovingGate: applied.
+2026-07-27 21:34:54.669 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_AlwaysEnterApproachBody_Cave' patched at 0x7656C61F72CA (16 bytes).
+2026-07-27 21:34:54.669 +03:00 [INFO] plugin:Patches - Bot AI Vision_AlwaysEnterApproachBody_Cave: applied.
+2026-07-27 21:34:54.670 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_AlwaysEnterApproachBody' patched at 0x7656C61F7BB7 (6 bytes).
+2026-07-27 21:34:54.670 +03:00 [INFO] plugin:Patches - Bot AI Vision_AlwaysEnterApproachBody: applied.
+2026-07-27 21:34:54.671 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_AlwaysWatchApproachPoints_Cave' patched at 0x7656C620E8AA (16 bytes).
+2026-07-27 21:34:54.671 +03:00 [INFO] plugin:Patches - Bot AI Vision_AlwaysWatchApproachPoints_Cave: applied.
+2026-07-27 21:34:54.672 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_AlwaysWatchApproachPoints' patched at 0x7656C61F7525 (6 bytes).
+2026-07-27 21:34:54.672 +03:00 [INFO] plugin:Patches - Bot AI Vision_AlwaysWatchApproachPoints: applied.
+2026-07-27 21:34:54.675 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_AlwaysWatchApproachPoints_LoopEntry_Cave' patched at 0x7656C6214901 (32 bytes).
+2026-07-27 21:34:54.675 +03:00 [INFO] plugin:Patches - Bot AI Vision_AlwaysWatchApproachPoints_LoopEntry_Cave: applied.
+2026-07-27 21:34:54.676 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_AlwaysWatchApproachPoints_LoopEntry' patched at 0x7656C61F75B7 (11 bytes).
+2026-07-27 21:34:54.677 +03:00 [INFO] plugin:Patches - Bot AI Vision_AlwaysWatchApproachPoints_LoopEntry: applied.
+2026-07-27 21:34:54.679 +03:00 [INFO] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipHidingSpotCheck' patched at 0x7656C61F7B7A (6 bytes).
+2026-07-27 21:34:54.679 +03:00 [INFO] plugin:Patches - Bot AI Vision_ApproachBody_SkipHidingSpotCheck: applied.
+2026-07-27 21:34:54.680 +03:00 [INFO] plugin:Patches - Bot AI 'IsNoticable_AlwaysTrue' patched at 0x7656C61E2B40 (3 bytes).
+2026-07-27 21:34:54.680 +03:00 [INFO] plugin:Patches - Bot AI IsNoticable_AlwaysTrue: applied.
+2026-07-27 21:34:54.682 +03:00 [INFO] plugin:Patches - Bot AI 'InViewCone_RemoveOuterFOV' patched at 0x7656C61D7909 (2 bytes).
+2026-07-27 21:34:54.682 +03:00 [INFO] plugin:Patches - Bot AI InViewCone_RemoveOuterFOV: applied.
+2026-07-27 21:34:54.684 +03:00 [INFO] plugin:Patches - Bot AI 'InViewCone_RemoveInnerFOV' patched at 0x7656C61D7928 (3 bytes).
+2026-07-27 21:34:54.684 +03:00 [INFO] plugin:Patches - Bot AI InViewCone_RemoveInnerFOV: applied.
+2026-07-27 21:34:54.685 +03:00 [INFO] plugin:Patches - Bot AI 'InvestigateNoise_SkipSelfDefenseCheck' patched at 0x7656C629B0C4 (2 bytes).
+2026-07-27 21:34:54.686 +03:00 [INFO] plugin:Patches - Bot AI InvestigateNoise_SkipSelfDefenseCheck: applied.
+2026-07-27 21:34:54.686 +03:00 [INFO] plugin:Patches - Bot AI 'OnAudibleEvent_GlobalHearRange' patched at 0x7656C61F2FDA (6 bytes).
+2026-07-27 21:34:54.687 +03:00 [INFO] plugin:Patches - Bot AI OnAudibleEvent_GlobalHearRange: applied.
+2026-07-27 21:34:54.689 +03:00 [INFO] plugin:Patches - Bot AI 'TBot_BombsiteSearch_UseKnownPlantedSite' patched at 0x7656C628679F (5 bytes).
+2026-07-27 21:34:54.690 +03:00 [INFO] plugin:Patches - Bot AI TBot_BombsiteSearch_UseKnownPlantedSite: applied.
+2026-07-27 21:34:54.691 +03:00 [INFO] plugin:Patches - Bot AI 'BombPickup_CT_GlobalHearRange' patched at 0x7656C62828E1 (2 bytes).
+2026-07-27 21:34:54.691 +03:00 [INFO] plugin:Patches - Bot AI BombPickup_CT_GlobalHearRange: applied.
+2026-07-27 21:34:54.692 +03:00 [INFO] plugin:Patches - Bot AI 'BombBeep_CT_GlobalHearRange' patched at 0x7656C61EBE89 (6 bytes).
+2026-07-27 21:34:54.692 +03:00 [INFO] plugin:Patches - Bot AI BombBeep_CT_GlobalHearRange: applied.
+2026-07-27 21:34:54.695 +03:00 [INFO] plugin:Patches - Bot AI 'OnBombPlanted_AllBotsLearnSite' patched at 0x7656C620E39B (6 bytes).
+2026-07-27 21:34:54.695 +03:00 [INFO] plugin:Patches - Bot AI OnBombPlanted_AllBotsLearnSite: applied.
+2026-07-27 21:34:54.698 +03:00 [INFO] plugin:Patches - Bot AI 'CT_Defuse_EngageAndInvestigate' patched at 0x7656C6285F1E (5 bytes).
+2026-07-27 21:34:54.698 +03:00 [INFO] plugin:Patches - Bot AI CT_Defuse_EngageAndInvestigate: applied.
+2026-07-27 21:34:54.699 +03:00 [INFO] plugin:Patches - Bot AI 'DefuseBombState_OnUpdate_EngageAndInvestigate' patched at 0x7656C6282666 (5 bytes).
+2026-07-27 21:34:54.699 +03:00 [INFO] plugin:Patches - Bot AI DefuseBombState_OnUpdate_EngageAndInvestigate: applied.
+2026-07-27 21:34:54.700 +03:00 [INFO] plugin:Patches - Bot AI 'DefuseBombState_OnEnter_EngageAndInvestigate' patched at 0x7656C627FAAA (5 bytes).
+2026-07-27 21:34:54.700 +03:00 [INFO] plugin:Patches - Bot AI DefuseBombState_OnEnter_EngageAndInvestigate: applied.
+2026-07-27 21:34:54.703 +03:00 [INFO] plugin:Patches - Bot AI 'FlashbangAvoidance_Disable' patched at 0x7656C620C594 (14 bytes).
+2026-07-27 21:34:54.703 +03:00 [INFO] plugin:Patches - Bot AI FlashbangAvoidance_Disable: applied.
+2026-07-27 21:34:54.703 +03:00 [INFO] plugin:Patches - Bot AI Applied 43/43 patches.
+2026-07-27 21:34:54.703 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Patches - Bot AI
+2026-07-27 21:35:01.048 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin BotAimImprover
+2026-07-27 21:35:01.048 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotAimImprover
+2026-07-27 21:35:01.048 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotAimImprover
+2026-07-27 21:35:01.051 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAimImprover
+2026-07-27 21:35:01.065 +03:00 [EROR] plugin:BotAimImprover [BotAimImprover] Fatal error during Load() (signature broken?). Plugin inactive.
+System.InvalidOperationException: PickNewAimSpot signature resolved to zero address.
+   at BotAimImprover.BotAimImprover.Load(Boolean hotReload) in C:\Games\BETTERBOTS\FINAL\BotAimImprover\BotAimImprover.cs:line 171
+2026-07-27 21:35:01.069 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotAimImprover
+2026-07-27 21:35:01.507 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin RayTraceImpl
+2026-07-27 21:35:01.508 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin RayTraceImpl
+2026-07-27 21:35:01.510 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin RayTraceImpl
+2026-07-27 21:35:01.513 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RayTraceImpl
+2026-07-27 21:35:01.514 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RayTraceImpl
+2026-07-27 21:35:01.557 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin Patches - Bot AI
+2026-07-27 21:35:01.557 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin Patches - Bot AI
+2026-07-27 21:35:01.558 +03:00 [INFO] plugin:Patches - Bot AI Bot AI Patches unloading...
+2026-07-27 21:35:01.558 +03:00 [INFO] plugin:Patches - Bot AI All patches restored.
+2026-07-27 21:35:01.559 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin Patches - Bot AI
+2026-07-27 21:35:01.562 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-07-27 21:35:01.566 +03:00 [INFO] plugin:Patches - Bot AI Bot AI Patches loading...
+2026-07-27 21:35:01.585 +03:00 [INFO] plugin:Patches - Bot AI 'HasVisitedEnemySpawn' patched at 0x7656C6DD79A0 (7 bytes).
+2026-07-27 21:35:01.585 +03:00 [INFO] plugin:Patches - Bot AI HasVisitedEnemySpawn: applied.
+2026-07-27 21:35:01.589 +03:00 [INFO] plugin:Patches - Bot AI 'GameState_Reset' patched at 0x7656C6A9E1EE (8 bytes).
+2026-07-27 21:35:01.589 +03:00 [INFO] plugin:Patches - Bot AI GameState_Reset: applied.
+2026-07-27 21:35:01.592 +03:00 [INFO] plugin:Patches - Bot AI 'Idle_IsSafeAlwaysFalse' patched at 0x7656C62872C2 (2 bytes).
+2026-07-27 21:35:01.592 +03:00 [INFO] plugin:Patches - Bot AI Idle_IsSafeAlwaysFalse: applied.
+2026-07-27 21:35:01.602 +03:00 [EROR] plugin:Patches - Bot AI 'EscapeFromBomb_OnEnter_NoEquipKnife': signature not found.
+2026-07-27 21:35:01.602 +03:00 [EROR] plugin:Patches - Bot AI EscapeFromBomb_OnEnter_NoEquipKnife: FAILED.
+2026-07-27 21:35:01.605 +03:00 [INFO] plugin:Patches - Bot AI 'EscapeFromBomb_OnUpdate_NoEquipKnife' patched at 0x7656C6284119 (5 bytes).
+2026-07-27 21:35:01.605 +03:00 [INFO] plugin:Patches - Bot AI EscapeFromBomb_OnUpdate_NoEquipKnife: applied.
+2026-07-27 21:35:01.614 +03:00 [EROR] plugin:Patches - Bot AI 'EscapeFromFlames_OnEnter_NoEquipKnife': signature not found.
+2026-07-27 21:35:01.614 +03:00 [EROR] plugin:Patches - Bot AI EscapeFromFlames_OnEnter_NoEquipKnife: FAILED.
+2026-07-27 21:35:01.617 +03:00 [INFO] plugin:Patches - Bot AI 'PlantBombLookAtPriorityLow' patched at 0x7656C6280BEF (5 bytes).
+2026-07-27 21:35:01.617 +03:00 [INFO] plugin:Patches - Bot AI PlantBombLookAtPriorityLow: applied.
+2026-07-27 21:35:01.619 +03:00 [INFO] plugin:Patches - Bot AI 'DefuseBombLookAtPriorityLow' patched at 0x7656C6282698 (5 bytes).
+2026-07-27 21:35:01.619 +03:00 [INFO] plugin:Patches - Bot AI DefuseBombLookAtPriorityLow: applied.
+2026-07-27 21:35:01.638 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBomb_SkipIsVisibleCheck': signature not found.
+2026-07-27 21:35:01.638 +03:00 [EROR] plugin:Patches - Bot AI DefuseBomb_SkipIsVisibleCheck: FAILED.
+2026-07-27 21:35:01.657 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_SkipFireRateCheck': signature not found.
+2026-07-27 21:35:01.657 +03:00 [EROR] plugin:Patches - Bot AI AttackState_SkipFireRateCheck: FAILED.
+2026-07-27 21:35:01.658 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipSteadyFireShortcut' patched at 0x7656C628DE67 (6 bytes).
+2026-07-27 21:35:01.658 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipSteadyFireShortcut: applied.
+2026-07-27 21:35:01.660 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipZoomFireShortcut' patched at 0x7656C628E19E (6 bytes).
+2026-07-27 21:35:01.660 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipZoomFireShortcut: applied.
+2026-07-27 21:35:01.661 +03:00 [INFO] plugin:Patches - Bot AI 'SprayAllDistances_ForceHoldTrigger' patched at 0x7656C628E3BB (5 bytes).
+2026-07-27 21:35:01.661 +03:00 [INFO] plugin:Patches - Bot AI SprayAllDistances_ForceHoldTrigger: applied.
+2026-07-27 21:35:01.695 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_DodgeChance100_Always': signature not found.
+2026-07-27 21:35:01.695 +03:00 [EROR] plugin:Patches - Bot AI AttackState_DodgeChance100_Always: FAILED.
+2026-07-27 21:35:01.725 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_RetreatOnSniper_Disable': signature not found.
+2026-07-27 21:35:01.725 +03:00 [EROR] plugin:Patches - Bot AI AttackState_RetreatOnSniper_Disable: FAILED.
+2026-07-27 21:35:01.757 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_SkipSniperSpreadCheck': signature not found.
+2026-07-27 21:35:01.757 +03:00 [EROR] plugin:Patches - Bot AI AttackState_SkipSniperSpreadCheck: FAILED.
+2026-07-27 21:35:01.758 +03:00 [INFO] plugin:Patches - Bot AI 'AllSkill_KeepMoving_WhenSeeSniper' patched at 0x7656C620CB8A (2 bytes).
+2026-07-27 21:35:01.758 +03:00 [INFO] plugin:Patches - Bot AI AllSkill_KeepMoving_WhenSeeSniper: applied.
+2026-07-27 21:35:01.768 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_CanStrafe_jne': signature not found.
+2026-07-27 21:35:01.768 +03:00 [EROR] plugin:Patches - Bot AI AttackState_CanStrafe_jne: FAILED.
+2026-07-27 21:35:01.780 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_DodgeDuringReload': signature not found.
+2026-07-27 21:35:01.780 +03:00 [EROR] plugin:Patches - Bot AI AttackState_DodgeDuringReload: FAILED.
+2026-07-27 21:35:01.782 +03:00 [INFO] plugin:Patches - Bot AI 'SniperCrouchDodge_jb' patched at 0x7656C628C98F (6 bytes).
+2026-07-27 21:35:01.782 +03:00 [INFO] plugin:Patches - Bot AI SniperCrouchDodge_jb: applied.
+2026-07-27 21:35:01.786 +03:00 [INFO] plugin:Patches - Bot AI 'SniperDodge_SkipIsSniper_DodgeA' patched at 0x7656C628CE2A (6 bytes).
+2026-07-27 21:35:01.786 +03:00 [INFO] plugin:Patches - Bot AI SniperDodge_SkipIsSniper_DodgeA: applied.
+2026-07-27 21:35:01.792 +03:00 [INFO] plugin:Patches - Bot AI 'LowSKill_JumpChance0' patched at 0x7656C6A5E1CD (2 bytes).
+2026-07-27 21:35:01.792 +03:00 [INFO] plugin:Patches - Bot AI LowSKill_JumpChance0: applied.
+2026-07-27 21:35:01.804 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_SkipIsMovingGate': signature not found.
+2026-07-27 21:35:01.804 +03:00 [EROR] plugin:Patches - Bot AI Vision_SkipIsMovingGate: FAILED.
+2026-07-27 21:35:01.815 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_AlwaysEnterApproachBody': signature not found.
+2026-07-27 21:35:01.815 +03:00 [EROR] plugin:Patches - Bot AI Vision_AlwaysEnterApproachBody: FAILED.
+2026-07-27 21:35:01.827 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_AlwaysWatchApproachPoints': signature not found.
+2026-07-27 21:35:01.827 +03:00 [EROR] plugin:Patches - Bot AI Vision_AlwaysWatchApproachPoints: FAILED.
+2026-07-27 21:35:01.840 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipSkillCheck': signature not found.
+2026-07-27 21:35:01.840 +03:00 [EROR] plugin:Patches - Bot AI Vision_ApproachBody_SkipSkillCheck: FAILED.
+2026-07-27 21:35:01.873 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipHidingSpotCheck': signature not found.
+2026-07-27 21:35:01.873 +03:00 [EROR] plugin:Patches - Bot AI Vision_ApproachBody_SkipHidingSpotCheck: FAILED.
+2026-07-27 21:35:01.874 +03:00 [INFO] plugin:Patches - Bot AI 'IsNoticable_AlwaysTrue' patched at 0x7656C61E2B40 (3 bytes).
+2026-07-27 21:35:01.874 +03:00 [INFO] plugin:Patches - Bot AI IsNoticable_AlwaysTrue: applied.
+2026-07-27 21:35:01.903 +03:00 [EROR] plugin:Patches - Bot AI 'InViewCone_RemoveOuterFOV': signature not found.
+2026-07-27 21:35:01.903 +03:00 [EROR] plugin:Patches - Bot AI InViewCone_RemoveOuterFOV: FAILED.
+2026-07-27 21:35:01.929 +03:00 [EROR] plugin:Patches - Bot AI 'InViewCone_RemoveInnerFOV': signature not found.
+2026-07-27 21:35:01.929 +03:00 [EROR] plugin:Patches - Bot AI InViewCone_RemoveInnerFOV: FAILED.
+2026-07-27 21:35:01.930 +03:00 [INFO] plugin:Patches - Bot AI 'InvestigateNoise_SkipSelfDefenseCheck' patched at 0x7656C629B0C4 (2 bytes).
+2026-07-27 21:35:01.930 +03:00 [INFO] plugin:Patches - Bot AI InvestigateNoise_SkipSelfDefenseCheck: applied.
+2026-07-27 21:35:01.940 +03:00 [EROR] plugin:Patches - Bot AI 'OnAudibleEvent_GlobalHearRange': signature not found.
+2026-07-27 21:35:01.940 +03:00 [EROR] plugin:Patches - Bot AI OnAudibleEvent_GlobalHearRange: FAILED.
+2026-07-27 21:35:01.968 +03:00 [EROR] plugin:Patches - Bot AI 'TBot_BombsiteSearch_UseKnownPlantedSite': signature not found.
+2026-07-27 21:35:01.968 +03:00 [EROR] plugin:Patches - Bot AI TBot_BombsiteSearch_UseKnownPlantedSite: FAILED.
+2026-07-27 21:35:01.970 +03:00 [INFO] plugin:Patches - Bot AI 'BombPickup_CT_GlobalHearRange' patched at 0x7656C62828E1 (2 bytes).
+2026-07-27 21:35:01.970 +03:00 [INFO] plugin:Patches - Bot AI BombPickup_CT_GlobalHearRange: applied.
+2026-07-27 21:35:01.970 +03:00 [INFO] plugin:Patches - Bot AI 'BombBeep_CT_GlobalHearRange' patched at 0x7656C61EBE89 (6 bytes).
+2026-07-27 21:35:01.970 +03:00 [INFO] plugin:Patches - Bot AI BombBeep_CT_GlobalHearRange: applied.
+2026-07-27 21:35:01.999 +03:00 [EROR] plugin:Patches - Bot AI 'OnBombPlanted_AllBotsLearnSite': signature not found.
+2026-07-27 21:35:01.999 +03:00 [EROR] plugin:Patches - Bot AI OnBombPlanted_AllBotsLearnSite: FAILED.
+2026-07-27 21:35:02.002 +03:00 [INFO] plugin:Patches - Bot AI 'CT_Defuse_EngageAndInvestigate' patched at 0x7656C6285F1E (5 bytes).
+2026-07-27 21:35:02.002 +03:00 [INFO] plugin:Patches - Bot AI CT_Defuse_EngageAndInvestigate: applied.
+2026-07-27 21:35:02.012 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBombState_OnUpdate_EngageAndInvestigate': signature not found.
+2026-07-27 21:35:02.012 +03:00 [EROR] plugin:Patches - Bot AI DefuseBombState_OnUpdate_EngageAndInvestigate: FAILED.
+2026-07-27 21:35:02.021 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBombState_OnEnter_EngageAndInvestigate': signature not found.
+2026-07-27 21:35:02.021 +03:00 [EROR] plugin:Patches - Bot AI DefuseBombState_OnEnter_EngageAndInvestigate: FAILED.
+2026-07-27 21:35:02.051 +03:00 [EROR] plugin:Patches - Bot AI 'FlashbangAvoidance_Disable': signature not found.
+2026-07-27 21:35:02.051 +03:00 [EROR] plugin:Patches - Bot AI FlashbangAvoidance_Disable: FAILED.
+2026-07-27 21:35:02.051 +03:00 [INFO] plugin:Patches - Bot AI Applied 18/40 patches.
+2026-07-27 21:35:02.051 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Patches - Bot AI
+2026-07-27 21:35:02.052 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin BotBuyPatch
+2026-07-27 21:35:02.052 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotBuyPatch
+2026-07-27 21:35:02.052 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotBuyPatch
+2026-07-27 21:35:02.056 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotBuy
+2026-07-27 21:35:02.057 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotBuyPatch
+2026-07-27 21:35:02.057 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin Smarter-Bot
+2026-07-27 21:35:02.057 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin Smarter-Bot
+2026-07-27 21:35:02.058 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin Smarter-Bot
+2026-07-27 21:35:02.061 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotState
+2026-07-27 21:35:02.066 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Smarter-Bot
+2026-07-27 21:35:02.066 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin BotControllerImpl
+2026-07-27 21:35:02.067 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin RoundDamageRecap
+2026-07-27 21:35:02.067 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin RoundDamageRecap
+2026-07-27 21:35:02.067 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin RoundDamageRecap
+2026-07-27 21:35:02.069 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin BotHiderImpl
+2026-07-27 21:35:02.069 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotHiderImpl
+2026-07-27 21:35:02.078 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotHiderImpl
+2026-07-27 21:35:02.079 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin NadeSystem
+2026-07-27 21:35:02.079 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin NadeSystem
+2026-07-27 21:35:02.079 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin NadeSystem
+2026-07-27 21:35:31.924 +03:00 [INFO] (cssharp:PluginContext) Plugin BotRandomizer has been deleted, unloading...
+2026-07-27 21:35:31.925 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotRandomizer
+2026-07-27 21:35:31.926 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotRandomizer
+2026-07-27 21:40:10.418 +03:00 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+2026-07-27 21:40:10.474 +03:00 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+2026-07-27 21:40:10.477 +03:00 [INFO] (cssharp:GameDataProvider) Successfully loaded 46 game data entries from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+2026-07-27 21:40:10.479 +03:00 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admins.json
+2026-07-27 21:40:10.484 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 21:40:10.485 +03:00 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+2026-07-27 21:40:10.485 +03:00 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+2026-07-27 21:40:10.628 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAimImprover
+2026-07-27 21:40:10.660 +03:00 [EROR] plugin:BotAimImprover [BotAimImprover] Fatal error during Load() (signature broken?). Plugin inactive.
+System.InvalidOperationException: PickNewAimSpot signature resolved to zero address.
+   at BotAimImprover.BotAimImprover.Load(Boolean hotReload) in C:\Games\BETTERBOTS\FINAL\BotAimImprover\BotAimImprover.cs:line 171
+2026-07-27 21:40:10.666 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotAimImprover
+2026-07-27 21:40:10.681 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RayTraceImpl
+2026-07-27 21:40:10.683 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RayTraceImpl
+2026-07-27 21:40:10.687 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-07-27 21:40:10.690 +03:00 [INFO] plugin:Patches - Bot AI Bot AI Patches loading...
+2026-07-27 21:40:10.711 +03:00 [INFO] plugin:Patches - Bot AI 'HasVisitedEnemySpawn' patched at 0x7DAFF2DD79A0 (7 bytes).
+2026-07-27 21:40:10.711 +03:00 [INFO] plugin:Patches - Bot AI HasVisitedEnemySpawn: applied.
+2026-07-27 21:40:10.716 +03:00 [INFO] plugin:Patches - Bot AI 'GameState_Reset' patched at 0x7DAFF2A9E1EE (8 bytes).
+2026-07-27 21:40:10.716 +03:00 [INFO] plugin:Patches - Bot AI GameState_Reset: applied.
+2026-07-27 21:40:10.719 +03:00 [INFO] plugin:Patches - Bot AI 'Idle_IsSafeAlwaysFalse' patched at 0x7DAFF22872C2 (2 bytes).
+2026-07-27 21:40:10.719 +03:00 [INFO] plugin:Patches - Bot AI Idle_IsSafeAlwaysFalse: applied.
+2026-07-27 21:40:10.728 +03:00 [EROR] plugin:Patches - Bot AI 'EscapeFromBomb_OnEnter_NoEquipKnife': signature not found.
+2026-07-27 21:40:10.728 +03:00 [EROR] plugin:Patches - Bot AI EscapeFromBomb_OnEnter_NoEquipKnife: FAILED.
+2026-07-27 21:40:10.730 +03:00 [INFO] plugin:Patches - Bot AI 'EscapeFromBomb_OnUpdate_NoEquipKnife' patched at 0x7DAFF2284119 (5 bytes).
+2026-07-27 21:40:10.731 +03:00 [INFO] plugin:Patches - Bot AI EscapeFromBomb_OnUpdate_NoEquipKnife: applied.
+2026-07-27 21:40:10.740 +03:00 [EROR] plugin:Patches - Bot AI 'EscapeFromFlames_OnEnter_NoEquipKnife': signature not found.
+2026-07-27 21:40:10.741 +03:00 [EROR] plugin:Patches - Bot AI EscapeFromFlames_OnEnter_NoEquipKnife: FAILED.
+2026-07-27 21:40:10.743 +03:00 [INFO] plugin:Patches - Bot AI 'PlantBombLookAtPriorityLow' patched at 0x7DAFF2280BEF (5 bytes).
+2026-07-27 21:40:10.744 +03:00 [INFO] plugin:Patches - Bot AI PlantBombLookAtPriorityLow: applied.
+2026-07-27 21:40:10.745 +03:00 [INFO] plugin:Patches - Bot AI 'DefuseBombLookAtPriorityLow' patched at 0x7DAFF2282698 (5 bytes).
+2026-07-27 21:40:10.745 +03:00 [INFO] plugin:Patches - Bot AI DefuseBombLookAtPriorityLow: applied.
+2026-07-27 21:40:10.764 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBomb_SkipIsVisibleCheck': signature not found.
+2026-07-27 21:40:10.765 +03:00 [EROR] plugin:Patches - Bot AI DefuseBomb_SkipIsVisibleCheck: FAILED.
+2026-07-27 21:40:10.784 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_SkipFireRateCheck': signature not found.
+2026-07-27 21:40:10.784 +03:00 [EROR] plugin:Patches - Bot AI AttackState_SkipFireRateCheck: FAILED.
+2026-07-27 21:40:10.785 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipSteadyFireShortcut' patched at 0x7DAFF228DE67 (6 bytes).
+2026-07-27 21:40:10.785 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipSteadyFireShortcut: applied.
+2026-07-27 21:40:10.787 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipZoomFireShortcut' patched at 0x7DAFF228E19E (6 bytes).
+2026-07-27 21:40:10.787 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipZoomFireShortcut: applied.
+2026-07-27 21:40:10.788 +03:00 [INFO] plugin:Patches - Bot AI 'SprayAllDistances_ForceHoldTrigger' patched at 0x7DAFF228E3BB (5 bytes).
+2026-07-27 21:40:10.788 +03:00 [INFO] plugin:Patches - Bot AI SprayAllDistances_ForceHoldTrigger: applied.
+2026-07-27 21:40:10.818 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_DodgeChance100_Always': signature not found.
+2026-07-27 21:40:10.818 +03:00 [EROR] plugin:Patches - Bot AI AttackState_DodgeChance100_Always: FAILED.
+2026-07-27 21:40:10.847 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_RetreatOnSniper_Disable': signature not found.
+2026-07-27 21:40:10.847 +03:00 [EROR] plugin:Patches - Bot AI AttackState_RetreatOnSniper_Disable: FAILED.
+2026-07-27 21:40:10.877 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_SkipSniperSpreadCheck': signature not found.
+2026-07-27 21:40:10.877 +03:00 [EROR] plugin:Patches - Bot AI AttackState_SkipSniperSpreadCheck: FAILED.
+2026-07-27 21:40:10.879 +03:00 [INFO] plugin:Patches - Bot AI 'AllSkill_KeepMoving_WhenSeeSniper' patched at 0x7DAFF220CB8A (2 bytes).
+2026-07-27 21:40:10.879 +03:00 [INFO] plugin:Patches - Bot AI AllSkill_KeepMoving_WhenSeeSniper: applied.
+2026-07-27 21:40:10.888 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_CanStrafe_jne': signature not found.
+2026-07-27 21:40:10.889 +03:00 [EROR] plugin:Patches - Bot AI AttackState_CanStrafe_jne: FAILED.
+2026-07-27 21:40:10.900 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_DodgeDuringReload': signature not found.
+2026-07-27 21:40:10.900 +03:00 [EROR] plugin:Patches - Bot AI AttackState_DodgeDuringReload: FAILED.
+2026-07-27 21:40:10.902 +03:00 [INFO] plugin:Patches - Bot AI 'SniperCrouchDodge_jb' patched at 0x7DAFF228C98F (6 bytes).
+2026-07-27 21:40:10.902 +03:00 [INFO] plugin:Patches - Bot AI SniperCrouchDodge_jb: applied.
+2026-07-27 21:40:10.905 +03:00 [INFO] plugin:Patches - Bot AI 'SniperDodge_SkipIsSniper_DodgeA' patched at 0x7DAFF228CE2A (6 bytes).
+2026-07-27 21:40:10.905 +03:00 [INFO] plugin:Patches - Bot AI SniperDodge_SkipIsSniper_DodgeA: applied.
+2026-07-27 21:40:10.910 +03:00 [INFO] plugin:Patches - Bot AI 'LowSKill_JumpChance0' patched at 0x7DAFF2A5E1CD (2 bytes).
+2026-07-27 21:40:10.911 +03:00 [INFO] plugin:Patches - Bot AI LowSKill_JumpChance0: applied.
+2026-07-27 21:40:10.922 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_SkipIsMovingGate': signature not found.
+2026-07-27 21:40:10.922 +03:00 [EROR] plugin:Patches - Bot AI Vision_SkipIsMovingGate: FAILED.
+2026-07-27 21:40:10.932 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_AlwaysEnterApproachBody': signature not found.
+2026-07-27 21:40:10.932 +03:00 [EROR] plugin:Patches - Bot AI Vision_AlwaysEnterApproachBody: FAILED.
+2026-07-27 21:40:10.943 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_AlwaysWatchApproachPoints': signature not found.
+2026-07-27 21:40:10.943 +03:00 [EROR] plugin:Patches - Bot AI Vision_AlwaysWatchApproachPoints: FAILED.
+2026-07-27 21:40:10.954 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipSkillCheck': signature not found.
+2026-07-27 21:40:10.955 +03:00 [EROR] plugin:Patches - Bot AI Vision_ApproachBody_SkipSkillCheck: FAILED.
+2026-07-27 21:40:10.984 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipHidingSpotCheck': signature not found.
+2026-07-27 21:40:10.985 +03:00 [EROR] plugin:Patches - Bot AI Vision_ApproachBody_SkipHidingSpotCheck: FAILED.
+2026-07-27 21:40:10.985 +03:00 [INFO] plugin:Patches - Bot AI 'IsNoticable_AlwaysTrue' patched at 0x7DAFF21E2B40 (3 bytes).
+2026-07-27 21:40:10.986 +03:00 [INFO] plugin:Patches - Bot AI IsNoticable_AlwaysTrue: applied.
+2026-07-27 21:40:11.016 +03:00 [EROR] plugin:Patches - Bot AI 'InViewCone_RemoveOuterFOV': signature not found.
+2026-07-27 21:40:11.016 +03:00 [EROR] plugin:Patches - Bot AI InViewCone_RemoveOuterFOV: FAILED.
+2026-07-27 21:40:11.042 +03:00 [EROR] plugin:Patches - Bot AI 'InViewCone_RemoveInnerFOV': signature not found.
+2026-07-27 21:40:11.042 +03:00 [EROR] plugin:Patches - Bot AI InViewCone_RemoveInnerFOV: FAILED.
+2026-07-27 21:40:11.044 +03:00 [INFO] plugin:Patches - Bot AI 'InvestigateNoise_SkipSelfDefenseCheck' patched at 0x7DAFF229B0C4 (2 bytes).
+2026-07-27 21:40:11.044 +03:00 [INFO] plugin:Patches - Bot AI InvestigateNoise_SkipSelfDefenseCheck: applied.
+2026-07-27 21:40:11.054 +03:00 [EROR] plugin:Patches - Bot AI 'OnAudibleEvent_GlobalHearRange': signature not found.
+2026-07-27 21:40:11.055 +03:00 [EROR] plugin:Patches - Bot AI OnAudibleEvent_GlobalHearRange: FAILED.
+2026-07-27 21:40:11.085 +03:00 [EROR] plugin:Patches - Bot AI 'TBot_BombsiteSearch_UseKnownPlantedSite': signature not found.
+2026-07-27 21:40:11.085 +03:00 [EROR] plugin:Patches - Bot AI TBot_BombsiteSearch_UseKnownPlantedSite: FAILED.
+2026-07-27 21:40:11.087 +03:00 [INFO] plugin:Patches - Bot AI 'BombPickup_CT_GlobalHearRange' patched at 0x7DAFF22828E1 (2 bytes).
+2026-07-27 21:40:11.088 +03:00 [INFO] plugin:Patches - Bot AI BombPickup_CT_GlobalHearRange: applied.
+2026-07-27 21:40:11.089 +03:00 [INFO] plugin:Patches - Bot AI 'BombBeep_CT_GlobalHearRange' patched at 0x7DAFF21EBE89 (6 bytes).
+2026-07-27 21:40:11.089 +03:00 [INFO] plugin:Patches - Bot AI BombBeep_CT_GlobalHearRange: applied.
+2026-07-27 21:40:11.118 +03:00 [EROR] plugin:Patches - Bot AI 'OnBombPlanted_AllBotsLearnSite': signature not found.
+2026-07-27 21:40:11.118 +03:00 [EROR] plugin:Patches - Bot AI OnBombPlanted_AllBotsLearnSite: FAILED.
+2026-07-27 21:40:11.121 +03:00 [INFO] plugin:Patches - Bot AI 'CT_Defuse_EngageAndInvestigate' patched at 0x7DAFF2285F1E (5 bytes).
+2026-07-27 21:40:11.121 +03:00 [INFO] plugin:Patches - Bot AI CT_Defuse_EngageAndInvestigate: applied.
+2026-07-27 21:40:11.131 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBombState_OnUpdate_EngageAndInvestigate': signature not found.
+2026-07-27 21:40:11.131 +03:00 [EROR] plugin:Patches - Bot AI DefuseBombState_OnUpdate_EngageAndInvestigate: FAILED.
+2026-07-27 21:40:11.140 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBombState_OnEnter_EngageAndInvestigate': signature not found.
+2026-07-27 21:40:11.140 +03:00 [EROR] plugin:Patches - Bot AI DefuseBombState_OnEnter_EngageAndInvestigate: FAILED.
+2026-07-27 21:40:11.170 +03:00 [EROR] plugin:Patches - Bot AI 'FlashbangAvoidance_Disable': signature not found.
+2026-07-27 21:40:11.170 +03:00 [EROR] plugin:Patches - Bot AI FlashbangAvoidance_Disable: FAILED.
+2026-07-27 21:40:11.171 +03:00 [INFO] plugin:Patches - Bot AI Applied 18/40 patches.
+2026-07-27 21:40:11.171 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Patches - Bot AI
+2026-07-27 21:40:11.175 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotBuy
+2026-07-27 21:40:11.176 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotBuyPatch
+2026-07-27 21:40:11.180 +03:00 [INFO] (cssharp:PluginContext) Loading plugin PlayerSettings
+2026-07-27 21:40:11.214 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin PlayerSettings [Core]
+2026-07-27 21:40:11.219 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2_ExecAfter
+2026-07-27 21:40:11.220 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2_ExecAfter
+2026-07-27 21:40:11.224 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotState
+2026-07-27 21:40:11.234 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Smarter-Bot
+2026-07-27 21:40:11.238 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotControllerImpl
+2026-07-27 21:40:11.240 +03:00 [EROR] (cssharp:PluginContext) Failed to load plugin BotControllerImpl
+System.DllNotFoundException: Unable to load shared library 'BotController' or one of its dependencies. In order to help diagnose loading problems, consider using a tool like strace. If you're using glibc, consider setting the LD_DEBUG environment variable: 
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController: cannot open shared object file: No such file or directory
+
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerImpl.BotControllerPlugin.Load(Boolean hotReload)
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.Load(Boolean hotReload) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 236
+2026-07-27 21:40:11.242 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotControllerImpl
+2026-07-27 21:40:11.243 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotControllerImpl
+2026-07-27 21:40:11.247 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RoundDamageRecap
+2026-07-27 21:40:11.248 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RoundDamageRecap
+2026-07-27 21:40:11.252 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotHiderImpl
+2026-07-27 21:40:11.369 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotHiderImpl
+2026-07-27 21:40:11.381 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2-SimpleAdmin
+2026-07-27 21:40:11.493 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2-SimpleAdmin (RELEASE)
+2026-07-27 21:40:11.499 +03:00 [INFO] (cssharp:PluginContext) Loading plugin NadeSystem
+2026-07-27 21:40:11.540 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin NadeSystem
+2026-07-27 21:40:11.544 +03:00 [INFO] (cssharp:PluginContext) Loading plugin AgdsRandomizer
+2026-07-27 21:40:11.648 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin AgdsRandomizer
+2026-07-27 21:40:11.652 +03:00 [INFO] (cssharp:PluginContext) Loading plugin MenuManagerCore
+2026-07-27 21:40:11.663 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin MenuManager [Core]
+2026-07-27 21:40:11.713 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.InvalidOperationException: Nullable object must have a value.
+   at RayTraceImpl.NativeBridge.Initialize() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 173
+   at RayTraceImpl.RayTraceImpl.OnMetamodAllPluginsLoaded() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 51
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.BasePlugin.<>c__DisplayClass56_0`1.<RegisterListener>b__2(ScriptContext context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/BasePlugin.cs:line 305
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 86
+2026-07-27 21:40:11.835 +03:00 [WARN] plugin:CS2-SimpleAdmin (RELEASE) Plugin is outdated! Check https://github.com/daffyyyy/CS2-SimpleAdmin
+2026-07-27 21:40:13.920 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_ban` with aliases: `css_ban`
+2026-07-27 21:40:13.921 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addban` with aliases: `css_addban`
+2026-07-27 21:40:13.921 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_banip` with aliases: `css_banip`
+2026-07-27 21:40:13.922 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unban` with aliases: `css_unban`
+2026-07-27 21:40:13.922 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_warn` with aliases: `css_warn`
+2026-07-27 21:40:13.922 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unwarn` with aliases: `css_unwarn`
+2026-07-27 21:40:13.922 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_asay` with aliases: `css_asay`
+2026-07-27 21:40:13.922 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_cssay` with aliases: `css_cssay`
+2026-07-27 21:40:13.922 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_say` with aliases: `css_say`
+2026-07-27 21:40:13.922 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_psay` with aliases: `css_psay`
+2026-07-27 21:40:13.922 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_csay` with aliases: `css_csay`
+2026-07-27 21:40:13.922 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_hsay` with aliases: `css_hsay`
+2026-07-27 21:40:13.922 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_penalties` with aliases: `css_penalties, css_mypenalties, css_comms`
+2026-07-27 21:40:13.922 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_admin` with aliases: `css_admin`
+2026-07-27 21:40:13.922 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_adminhelp` with aliases: `css_adminhelp`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addadmin` with aliases: `css_addadmin`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_deladmin` with aliases: `css_deladmin`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addgroup` with aliases: `css_addgroup`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_delgroup` with aliases: `css_delgroup`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_reloadadmins` with aliases: `css_reloadadmins`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_reloadbans` with aliases: `css_reloadbans`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_hide` with aliases: `css_hide, css_stealth`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_hidecomms` with aliases: `css_hidecomms`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_who` with aliases: `css_who`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_disconnected` with aliases: `css_disconnected, css_last`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_warns` with aliases: `css_warns`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_players` with aliases: `css_players`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_kick` with aliases: `css_kick`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_map` with aliases: `css_map, css_changemap`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_wsmap` with aliases: `css_wsmap, css_changewsmap, css_workshop`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_cvar` with aliases: `css_cvar`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_rcon` with aliases: `css_rcon`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_rr` with aliases: `css_rr, css_rg, css_restart, css_restartgame`
+2026-07-27 21:40:13.923 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_gag` with aliases: `css_gag`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addgag` with aliases: `css_addgag`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_ungag` with aliases: `css_ungag`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_mute` with aliases: `css_mute`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addmute` with aliases: `css_addmute`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unmute` with aliases: `css_unmute`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_silence` with aliases: `css_silence`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addsilence` with aliases: `css_addsilence`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unsilence` with aliases: `css_unsilence`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_vote` with aliases: `css_vote`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_slay` with aliases: `css_slay`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_slap` with aliases: `css_slap`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_team` with aliases: `css_team`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_rename` with aliases: `css_rename`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_prename` with aliases: `css_prename`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_resize` with aliases: `css_resize, css_size`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_tp` with aliases: `css_tp, css_tpto, css_goto`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_bring` with aliases: `css_bring, css_tphere`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_pluginsmanager` with aliases: `css_pluginsmanager, css_pluginmanager`
+2026-07-27 21:40:13.924 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_adminvoice` with aliases: `css_adminvoice, css_listenall`
+2026-07-27 21:40:14.446 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Loaded server with ip 31.43.104.167
+2026-07-27 21:40:17.457 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Loaded admins!
+2026-07-27 21:40:19.461 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 21:40:21.464 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 21:41:48.943 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) [BAN CHECK] Player Greedy Wizard (76561199568731135) IP: 172.18.0.1 - BanType: 1 - CheckMultiAccounts: True - isBanned: False
+2026-07-27 21:41:51.176 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) [BAN CHECK] Player Greedy Wizard (76561199568731135) IP: 172.18.0.1 - BanType: 1 - CheckMultiAccounts: True - isBanned: False
+2026-07-27 22:05:42.921 +03:00 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+2026-07-27 22:05:42.968 +03:00 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+2026-07-27 22:05:42.971 +03:00 [INFO] (cssharp:GameDataProvider) Successfully loaded 46 game data entries from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+2026-07-27 22:05:42.973 +03:00 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admins.json
+2026-07-27 22:05:42.979 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 22:05:42.979 +03:00 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+2026-07-27 22:05:42.980 +03:00 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+2026-07-27 22:05:43.090 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAimImprover
+2026-07-27 22:05:43.122 +03:00 [EROR] plugin:BotAimImprover [BotAimImprover] Fatal error during Load() (signature broken?). Plugin inactive.
+System.InvalidOperationException: PickNewAimSpot signature resolved to zero address.
+   at BotAimImprover.BotAimImprover.Load(Boolean hotReload) in C:\Games\BETTERBOTS\FINAL\BotAimImprover\BotAimImprover.cs:line 171
+2026-07-27 22:05:43.129 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotAimImprover
+2026-07-27 22:05:43.144 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RayTraceImpl
+2026-07-27 22:05:43.146 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RayTraceImpl
+2026-07-27 22:05:43.150 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-07-27 22:05:43.153 +03:00 [INFO] plugin:Patches - Bot AI Bot AI Patches loading...
+2026-07-27 22:05:43.172 +03:00 [INFO] plugin:Patches - Bot AI 'HasVisitedEnemySpawn' patched at 0x70C1121D79A0 (7 bytes).
+2026-07-27 22:05:43.172 +03:00 [INFO] plugin:Patches - Bot AI HasVisitedEnemySpawn: applied.
+2026-07-27 22:05:43.176 +03:00 [INFO] plugin:Patches - Bot AI 'GameState_Reset' patched at 0x70C111E9E1EE (8 bytes).
+2026-07-27 22:05:43.176 +03:00 [INFO] plugin:Patches - Bot AI GameState_Reset: applied.
+2026-07-27 22:05:43.179 +03:00 [INFO] plugin:Patches - Bot AI 'Idle_IsSafeAlwaysFalse' patched at 0x70C1116872C2 (2 bytes).
+2026-07-27 22:05:43.180 +03:00 [INFO] plugin:Patches - Bot AI Idle_IsSafeAlwaysFalse: applied.
+2026-07-27 22:05:43.188 +03:00 [EROR] plugin:Patches - Bot AI 'EscapeFromBomb_OnEnter_NoEquipKnife': signature not found.
+2026-07-27 22:05:43.188 +03:00 [EROR] plugin:Patches - Bot AI EscapeFromBomb_OnEnter_NoEquipKnife: FAILED.
+2026-07-27 22:05:43.191 +03:00 [INFO] plugin:Patches - Bot AI 'EscapeFromBomb_OnUpdate_NoEquipKnife' patched at 0x70C111684119 (5 bytes).
+2026-07-27 22:05:43.191 +03:00 [INFO] plugin:Patches - Bot AI EscapeFromBomb_OnUpdate_NoEquipKnife: applied.
+2026-07-27 22:05:43.204 +03:00 [EROR] plugin:Patches - Bot AI 'EscapeFromFlames_OnEnter_NoEquipKnife': signature not found.
+2026-07-27 22:05:43.204 +03:00 [EROR] plugin:Patches - Bot AI EscapeFromFlames_OnEnter_NoEquipKnife: FAILED.
+2026-07-27 22:05:43.207 +03:00 [INFO] plugin:Patches - Bot AI 'PlantBombLookAtPriorityLow' patched at 0x70C111680BEF (5 bytes).
+2026-07-27 22:05:43.207 +03:00 [INFO] plugin:Patches - Bot AI PlantBombLookAtPriorityLow: applied.
+2026-07-27 22:05:43.208 +03:00 [INFO] plugin:Patches - Bot AI 'DefuseBombLookAtPriorityLow' patched at 0x70C111682698 (5 bytes).
+2026-07-27 22:05:43.209 +03:00 [INFO] plugin:Patches - Bot AI DefuseBombLookAtPriorityLow: applied.
+2026-07-27 22:05:43.228 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBomb_SkipIsVisibleCheck': signature not found.
+2026-07-27 22:05:43.228 +03:00 [EROR] plugin:Patches - Bot AI DefuseBomb_SkipIsVisibleCheck: FAILED.
+2026-07-27 22:05:43.246 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_SkipFireRateCheck': signature not found.
+2026-07-27 22:05:43.247 +03:00 [EROR] plugin:Patches - Bot AI AttackState_SkipFireRateCheck: FAILED.
+2026-07-27 22:05:43.248 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipSteadyFireShortcut' patched at 0x70C11168DE67 (6 bytes).
+2026-07-27 22:05:43.248 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipSteadyFireShortcut: applied.
+2026-07-27 22:05:43.249 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipZoomFireShortcut' patched at 0x70C11168E19E (6 bytes).
+2026-07-27 22:05:43.249 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipZoomFireShortcut: applied.
+2026-07-27 22:05:43.251 +03:00 [INFO] plugin:Patches - Bot AI 'SprayAllDistances_ForceHoldTrigger' patched at 0x70C11168E3BB (5 bytes).
+2026-07-27 22:05:43.251 +03:00 [INFO] plugin:Patches - Bot AI SprayAllDistances_ForceHoldTrigger: applied.
+2026-07-27 22:05:43.281 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_DodgeChance100_Always': signature not found.
+2026-07-27 22:05:43.282 +03:00 [EROR] plugin:Patches - Bot AI AttackState_DodgeChance100_Always: FAILED.
+2026-07-27 22:05:43.310 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_RetreatOnSniper_Disable': signature not found.
+2026-07-27 22:05:43.310 +03:00 [EROR] plugin:Patches - Bot AI AttackState_RetreatOnSniper_Disable: FAILED.
+2026-07-27 22:05:43.340 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_SkipSniperSpreadCheck': signature not found.
+2026-07-27 22:05:43.341 +03:00 [EROR] plugin:Patches - Bot AI AttackState_SkipSniperSpreadCheck: FAILED.
+2026-07-27 22:05:43.342 +03:00 [INFO] plugin:Patches - Bot AI 'AllSkill_KeepMoving_WhenSeeSniper' patched at 0x70C11160CB8A (2 bytes).
+2026-07-27 22:05:43.342 +03:00 [INFO] plugin:Patches - Bot AI AllSkill_KeepMoving_WhenSeeSniper: applied.
+2026-07-27 22:05:43.352 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_CanStrafe_jne': signature not found.
+2026-07-27 22:05:43.352 +03:00 [EROR] plugin:Patches - Bot AI AttackState_CanStrafe_jne: FAILED.
+2026-07-27 22:05:43.363 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_DodgeDuringReload': signature not found.
+2026-07-27 22:05:43.363 +03:00 [EROR] plugin:Patches - Bot AI AttackState_DodgeDuringReload: FAILED.
+2026-07-27 22:05:43.365 +03:00 [INFO] plugin:Patches - Bot AI 'SniperCrouchDodge_jb' patched at 0x70C11168C98F (6 bytes).
+2026-07-27 22:05:43.365 +03:00 [INFO] plugin:Patches - Bot AI SniperCrouchDodge_jb: applied.
+2026-07-27 22:05:43.368 +03:00 [INFO] plugin:Patches - Bot AI 'SniperDodge_SkipIsSniper_DodgeA' patched at 0x70C11168CE2A (6 bytes).
+2026-07-27 22:05:43.368 +03:00 [INFO] plugin:Patches - Bot AI SniperDodge_SkipIsSniper_DodgeA: applied.
+2026-07-27 22:05:43.373 +03:00 [INFO] plugin:Patches - Bot AI 'LowSKill_JumpChance0' patched at 0x70C111E5E1CD (2 bytes).
+2026-07-27 22:05:43.373 +03:00 [INFO] plugin:Patches - Bot AI LowSKill_JumpChance0: applied.
+2026-07-27 22:05:43.384 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_SkipIsMovingGate': signature not found.
+2026-07-27 22:05:43.384 +03:00 [EROR] plugin:Patches - Bot AI Vision_SkipIsMovingGate: FAILED.
+2026-07-27 22:05:43.394 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_AlwaysEnterApproachBody': signature not found.
+2026-07-27 22:05:43.394 +03:00 [EROR] plugin:Patches - Bot AI Vision_AlwaysEnterApproachBody: FAILED.
+2026-07-27 22:05:43.404 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_AlwaysWatchApproachPoints': signature not found.
+2026-07-27 22:05:43.405 +03:00 [EROR] plugin:Patches - Bot AI Vision_AlwaysWatchApproachPoints: FAILED.
+2026-07-27 22:05:43.415 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipSkillCheck': signature not found.
+2026-07-27 22:05:43.416 +03:00 [EROR] plugin:Patches - Bot AI Vision_ApproachBody_SkipSkillCheck: FAILED.
+2026-07-27 22:05:43.446 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipHidingSpotCheck': signature not found.
+2026-07-27 22:05:43.446 +03:00 [EROR] plugin:Patches - Bot AI Vision_ApproachBody_SkipHidingSpotCheck: FAILED.
+2026-07-27 22:05:43.447 +03:00 [INFO] plugin:Patches - Bot AI 'IsNoticable_AlwaysTrue' patched at 0x70C1115E2B40 (3 bytes).
+2026-07-27 22:05:43.447 +03:00 [INFO] plugin:Patches - Bot AI IsNoticable_AlwaysTrue: applied.
+2026-07-27 22:05:43.480 +03:00 [EROR] plugin:Patches - Bot AI 'InViewCone_RemoveOuterFOV': signature not found.
+2026-07-27 22:05:43.481 +03:00 [EROR] plugin:Patches - Bot AI InViewCone_RemoveOuterFOV: FAILED.
+2026-07-27 22:05:43.509 +03:00 [EROR] plugin:Patches - Bot AI 'InViewCone_RemoveInnerFOV': signature not found.
+2026-07-27 22:05:43.509 +03:00 [EROR] plugin:Patches - Bot AI InViewCone_RemoveInnerFOV: FAILED.
+2026-07-27 22:05:43.511 +03:00 [INFO] plugin:Patches - Bot AI 'InvestigateNoise_SkipSelfDefenseCheck' patched at 0x70C11169B0C4 (2 bytes).
+2026-07-27 22:05:43.511 +03:00 [INFO] plugin:Patches - Bot AI InvestigateNoise_SkipSelfDefenseCheck: applied.
+2026-07-27 22:05:43.521 +03:00 [EROR] plugin:Patches - Bot AI 'OnAudibleEvent_GlobalHearRange': signature not found.
+2026-07-27 22:05:43.521 +03:00 [EROR] plugin:Patches - Bot AI OnAudibleEvent_GlobalHearRange: FAILED.
+2026-07-27 22:05:43.549 +03:00 [EROR] plugin:Patches - Bot AI 'TBot_BombsiteSearch_UseKnownPlantedSite': signature not found.
+2026-07-27 22:05:43.549 +03:00 [EROR] plugin:Patches - Bot AI TBot_BombsiteSearch_UseKnownPlantedSite: FAILED.
+2026-07-27 22:05:43.551 +03:00 [INFO] plugin:Patches - Bot AI 'BombPickup_CT_GlobalHearRange' patched at 0x70C1116828E1 (2 bytes).
+2026-07-27 22:05:43.551 +03:00 [INFO] plugin:Patches - Bot AI BombPickup_CT_GlobalHearRange: applied.
+2026-07-27 22:05:43.552 +03:00 [INFO] plugin:Patches - Bot AI 'BombBeep_CT_GlobalHearRange' patched at 0x70C1115EBE89 (6 bytes).
+2026-07-27 22:05:43.552 +03:00 [INFO] plugin:Patches - Bot AI BombBeep_CT_GlobalHearRange: applied.
+2026-07-27 22:05:43.582 +03:00 [EROR] plugin:Patches - Bot AI 'OnBombPlanted_AllBotsLearnSite': signature not found.
+2026-07-27 22:05:43.582 +03:00 [EROR] plugin:Patches - Bot AI OnBombPlanted_AllBotsLearnSite: FAILED.
+2026-07-27 22:05:43.585 +03:00 [INFO] plugin:Patches - Bot AI 'CT_Defuse_EngageAndInvestigate' patched at 0x70C111685F1E (5 bytes).
+2026-07-27 22:05:43.585 +03:00 [INFO] plugin:Patches - Bot AI CT_Defuse_EngageAndInvestigate: applied.
+2026-07-27 22:05:43.595 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBombState_OnUpdate_EngageAndInvestigate': signature not found.
+2026-07-27 22:05:43.595 +03:00 [EROR] plugin:Patches - Bot AI DefuseBombState_OnUpdate_EngageAndInvestigate: FAILED.
+2026-07-27 22:05:43.606 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBombState_OnEnter_EngageAndInvestigate': signature not found.
+2026-07-27 22:05:43.606 +03:00 [EROR] plugin:Patches - Bot AI DefuseBombState_OnEnter_EngageAndInvestigate: FAILED.
+2026-07-27 22:05:43.635 +03:00 [EROR] plugin:Patches - Bot AI 'FlashbangAvoidance_Disable': signature not found.
+2026-07-27 22:05:43.635 +03:00 [EROR] plugin:Patches - Bot AI FlashbangAvoidance_Disable: FAILED.
+2026-07-27 22:05:43.635 +03:00 [INFO] plugin:Patches - Bot AI Applied 18/40 patches.
+2026-07-27 22:05:43.635 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Patches - Bot AI
+2026-07-27 22:05:43.639 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotBuy
+2026-07-27 22:05:43.641 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotBuyPatch
+2026-07-27 22:05:43.645 +03:00 [INFO] (cssharp:PluginContext) Loading plugin PlayerSettings
+2026-07-27 22:05:43.672 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin PlayerSettings [Core]
+2026-07-27 22:05:43.676 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2_ExecAfter
+2026-07-27 22:05:43.677 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2_ExecAfter
+2026-07-27 22:05:43.686 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotState
+2026-07-27 22:05:43.691 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Smarter-Bot
+2026-07-27 22:05:43.694 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotControllerImpl
+2026-07-27 22:05:43.696 +03:00 [EROR] (cssharp:PluginContext) Failed to load plugin BotControllerImpl
+System.DllNotFoundException: Unable to load shared library 'BotController' or one of its dependencies. In order to help diagnose loading problems, consider using a tool like strace. If you're using glibc, consider setting the LD_DEBUG environment variable: 
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController: cannot open shared object file: No such file or directory
+
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerImpl.BotControllerPlugin.Load(Boolean hotReload)
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.Load(Boolean hotReload) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 236
+2026-07-27 22:05:43.699 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotControllerImpl
+2026-07-27 22:05:43.700 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotControllerImpl
+2026-07-27 22:05:43.704 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RoundDamageRecap
+2026-07-27 22:05:43.705 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RoundDamageRecap
+2026-07-27 22:05:43.708 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotHiderImpl
+2026-07-27 22:05:43.826 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotHiderImpl
+2026-07-27 22:05:43.838 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2-SimpleAdmin
+2026-07-27 22:05:43.944 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2-SimpleAdmin (RELEASE)
+2026-07-27 22:05:43.949 +03:00 [INFO] (cssharp:PluginContext) Loading plugin NadeSystem
+2026-07-27 22:05:43.990 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin NadeSystem
+2026-07-27 22:05:43.994 +03:00 [INFO] (cssharp:PluginContext) Loading plugin AgdsRandomizer
+2026-07-27 22:05:44.096 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin AgdsRandomizer
+2026-07-27 22:05:44.100 +03:00 [INFO] (cssharp:PluginContext) Loading plugin MenuManagerCore
+2026-07-27 22:05:44.108 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin MenuManager [Core]
+2026-07-27 22:05:44.158 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.InvalidOperationException: Nullable object must have a value.
+   at RayTraceImpl.NativeBridge.Initialize() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 173
+   at RayTraceImpl.RayTraceImpl.OnMetamodAllPluginsLoaded() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 51
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.BasePlugin.<>c__DisplayClass56_0`1.<RegisterListener>b__2(ScriptContext context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/BasePlugin.cs:line 305
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 86
+2026-07-27 22:05:44.212 +03:00 [WARN] plugin:CS2-SimpleAdmin (RELEASE) Plugin is outdated! Check https://github.com/daffyyyy/CS2-SimpleAdmin
+2026-07-27 22:05:46.284 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_ban` with aliases: `css_ban`
+2026-07-27 22:05:46.285 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addban` with aliases: `css_addban`
+2026-07-27 22:05:46.285 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_banip` with aliases: `css_banip`
+2026-07-27 22:05:46.286 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unban` with aliases: `css_unban`
+2026-07-27 22:05:46.286 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_warn` with aliases: `css_warn`
+2026-07-27 22:05:46.286 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unwarn` with aliases: `css_unwarn`
+2026-07-27 22:05:46.286 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_asay` with aliases: `css_asay`
+2026-07-27 22:05:46.287 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_cssay` with aliases: `css_cssay`
+2026-07-27 22:05:46.287 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_say` with aliases: `css_say`
+2026-07-27 22:05:46.287 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_psay` with aliases: `css_psay`
+2026-07-27 22:05:46.287 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_csay` with aliases: `css_csay`
+2026-07-27 22:05:46.287 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_hsay` with aliases: `css_hsay`
+2026-07-27 22:05:46.287 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_penalties` with aliases: `css_penalties, css_mypenalties, css_comms`
+2026-07-27 22:05:46.287 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_admin` with aliases: `css_admin`
+2026-07-27 22:05:46.288 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_adminhelp` with aliases: `css_adminhelp`
+2026-07-27 22:05:46.288 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addadmin` with aliases: `css_addadmin`
+2026-07-27 22:05:46.289 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_deladmin` with aliases: `css_deladmin`
+2026-07-27 22:05:46.289 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addgroup` with aliases: `css_addgroup`
+2026-07-27 22:05:46.289 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_delgroup` with aliases: `css_delgroup`
+2026-07-27 22:05:46.290 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_reloadadmins` with aliases: `css_reloadadmins`
+2026-07-27 22:05:46.290 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_reloadbans` with aliases: `css_reloadbans`
+2026-07-27 22:05:46.290 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_hide` with aliases: `css_hide, css_stealth`
+2026-07-27 22:05:46.290 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_hidecomms` with aliases: `css_hidecomms`
+2026-07-27 22:05:46.290 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_who` with aliases: `css_who`
+2026-07-27 22:05:46.290 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_disconnected` with aliases: `css_disconnected, css_last`
+2026-07-27 22:05:46.290 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_warns` with aliases: `css_warns`
+2026-07-27 22:05:46.290 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_players` with aliases: `css_players`
+2026-07-27 22:05:46.291 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_kick` with aliases: `css_kick`
+2026-07-27 22:05:46.291 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_map` with aliases: `css_map, css_changemap`
+2026-07-27 22:05:46.291 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_wsmap` with aliases: `css_wsmap, css_changewsmap, css_workshop`
+2026-07-27 22:05:46.291 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_cvar` with aliases: `css_cvar`
+2026-07-27 22:05:46.292 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_rcon` with aliases: `css_rcon`
+2026-07-27 22:05:46.292 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_rr` with aliases: `css_rr, css_rg, css_restart, css_restartgame`
+2026-07-27 22:05:46.292 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_gag` with aliases: `css_gag`
+2026-07-27 22:05:46.292 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addgag` with aliases: `css_addgag`
+2026-07-27 22:05:46.292 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_ungag` with aliases: `css_ungag`
+2026-07-27 22:05:46.292 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_mute` with aliases: `css_mute`
+2026-07-27 22:05:46.292 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addmute` with aliases: `css_addmute`
+2026-07-27 22:05:46.292 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unmute` with aliases: `css_unmute`
+2026-07-27 22:05:46.292 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_silence` with aliases: `css_silence`
+2026-07-27 22:05:46.292 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addsilence` with aliases: `css_addsilence`
+2026-07-27 22:05:46.292 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unsilence` with aliases: `css_unsilence`
+2026-07-27 22:05:46.292 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_vote` with aliases: `css_vote`
+2026-07-27 22:05:46.292 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_slay` with aliases: `css_slay`
+2026-07-27 22:05:46.293 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_slap` with aliases: `css_slap`
+2026-07-27 22:05:46.293 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_team` with aliases: `css_team`
+2026-07-27 22:05:46.293 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_rename` with aliases: `css_rename`
+2026-07-27 22:05:46.293 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_prename` with aliases: `css_prename`
+2026-07-27 22:05:46.293 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_resize` with aliases: `css_resize, css_size`
+2026-07-27 22:05:46.293 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_tp` with aliases: `css_tp, css_tpto, css_goto`
+2026-07-27 22:05:46.293 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_bring` with aliases: `css_bring, css_tphere`
+2026-07-27 22:05:46.293 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_pluginsmanager` with aliases: `css_pluginsmanager, css_pluginmanager`
+2026-07-27 22:05:46.293 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_adminvoice` with aliases: `css_adminvoice, css_listenall`
+2026-07-27 22:05:46.817 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Loaded server with ip 31.43.104.167
+2026-07-27 22:05:50.083 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Loaded admins!
+2026-07-27 22:05:52.089 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 22:05:54.082 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 22:06:25.916 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) [BAN CHECK] Player Greedy Wizard (76561199568731135) IP: 172.18.0.1 - BanType: 1 - CheckMultiAccounts: True - isBanned: False
+2026-07-27 22:06:28.084 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) [BAN CHECK] Player Greedy Wizard (76561199568731135) IP: 172.18.0.1 - BanType: 1 - CheckMultiAccounts: True - isBanned: False
+2026-07-27 22:08:20.695 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RetakesPlugin
+2026-07-27 22:08:20.702 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Retakes Plugin
+2026-07-27 22:08:20.707 +03:00 [INFO] (cssharp:PluginContext) Loading plugin InstadefusePlugin
+2026-07-27 22:08:20.709 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Instadefuse Plugin
+2026-07-27 22:08:20.715 +03:00 [INFO] (cssharp:PluginContext) Loading plugin ClutchAnnouncePlugin
+2026-07-27 22:08:20.716 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Clutch Announce Plugin
+2026-07-27 22:09:37.743 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) [BAN CHECK] Player Greedy Wizard (76561199568731135) IP: 172.18.0.1 - BanType: 1 - CheckMultiAccounts: True - isBanned: False
+2026-07-27 22:09:37.891 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.ArgumentNullException: Schema target points to null. (Parameter 'pointer')
+   at CounterStrikeSharp.API.Core.CCSPlayerController.get_PlayerPawn() in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Generated/Schema/Classes/CCSPlayerController.g.cs:line 235
+   at BotBuyPatch.BotBuyPatch.<>c__DisplayClass18_0.<OnRoundStart>b__7() in C:\Games\BETTERBOTS\FINAL\BotBuy\BotBuy.cs:line 258
+   at InvokeStub_Action.Invoke(Object, Object, IntPtr*)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   --- End of inner exception stack trace ---
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 101
+2026-07-27 22:09:37.892 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.ArgumentNullException: Schema target points to null. (Parameter 'pointer')
+   at CounterStrikeSharp.API.Core.CCSPlayerController.get_PlayerPawn() in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Generated/Schema/Classes/CCSPlayerController.g.cs:line 235
+   at BotBuyPatch.BotBuyPatch.<>c__DisplayClass18_0.<OnRoundStart>b__6() in C:\Games\BETTERBOTS\FINAL\BotBuy\BotBuy.cs:line 231
+   at InvokeStub_Action.Invoke(Object, Object, IntPtr*)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   --- End of inner exception stack trace ---
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 101
+2026-07-27 22:09:37.893 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.ArgumentNullException: Schema target points to null. (Parameter 'pointer')
+   at CounterStrikeSharp.API.Core.CCSPlayerController.get_PlayerPawn() in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Generated/Schema/Classes/CCSPlayerController.g.cs:line 235
+   at BotBuyPatch.BotBuyPatch.<>c__DisplayClass18_0.<OnRoundStart>b__5() in C:\Games\BETTERBOTS\FINAL\BotBuy\BotBuy.cs:line 213
+   at InvokeStub_Action.Invoke(Object, Object, IntPtr*)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   --- End of inner exception stack trace ---
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 101
+2026-07-27 22:09:40.973 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) [BAN CHECK] Player Greedy Wizard (76561199568731135) IP: 172.18.0.1 - BanType: 1 - CheckMultiAccounts: True - isBanned: False
+2026-07-27 23:11:48.400 +03:00 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+2026-07-27 23:11:48.493 +03:00 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+2026-07-27 23:11:48.496 +03:00 [INFO] (cssharp:GameDataProvider) Successfully loaded 46 game data entries from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+2026-07-27 23:11:48.497 +03:00 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admins.json
+2026-07-27 23:11:48.506 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 23:11:48.506 +03:00 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+2026-07-27 23:11:48.507 +03:00 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+2026-07-27 23:11:48.806 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAimImprover
+2026-07-27 23:11:48.863 +03:00 [EROR] plugin:BotAimImprover [BotAimImprover] Fatal error during Load() (signature broken?). Plugin inactive.
+System.InvalidOperationException: PickNewAimSpot signature resolved to zero address.
+   at BotAimImprover.BotAimImprover.Load(Boolean hotReload) in C:\Games\BETTERBOTS\FINAL\BotAimImprover\BotAimImprover.cs:line 171
+2026-07-27 23:11:48.873 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotAimImprover
+2026-07-27 23:11:48.895 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RayTraceImpl
+2026-07-27 23:11:48.897 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RayTraceImpl
+2026-07-27 23:11:48.903 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-07-27 23:11:48.906 +03:00 [INFO] plugin:Patches - Bot AI Bot AI Patches loading...
+2026-07-27 23:11:48.926 +03:00 [INFO] plugin:Patches - Bot AI 'HasVisitedEnemySpawn' patched at 0x7207031D79A0 (7 bytes).
+2026-07-27 23:11:48.926 +03:00 [INFO] plugin:Patches - Bot AI HasVisitedEnemySpawn: applied.
+2026-07-27 23:11:48.930 +03:00 [INFO] plugin:Patches - Bot AI 'GameState_Reset' patched at 0x720702E9E1EE (8 bytes).
+2026-07-27 23:11:48.931 +03:00 [INFO] plugin:Patches - Bot AI GameState_Reset: applied.
+2026-07-27 23:11:48.934 +03:00 [INFO] plugin:Patches - Bot AI 'Idle_IsSafeAlwaysFalse' patched at 0x7207026872C2 (2 bytes).
+2026-07-27 23:11:48.934 +03:00 [INFO] plugin:Patches - Bot AI Idle_IsSafeAlwaysFalse: applied.
+2026-07-27 23:11:48.942 +03:00 [EROR] plugin:Patches - Bot AI 'EscapeFromBomb_OnEnter_NoEquipKnife': signature not found.
+2026-07-27 23:11:48.943 +03:00 [EROR] plugin:Patches - Bot AI EscapeFromBomb_OnEnter_NoEquipKnife: FAILED.
+2026-07-27 23:11:48.945 +03:00 [INFO] plugin:Patches - Bot AI 'EscapeFromBomb_OnUpdate_NoEquipKnife' patched at 0x720702684119 (5 bytes).
+2026-07-27 23:11:48.946 +03:00 [INFO] plugin:Patches - Bot AI EscapeFromBomb_OnUpdate_NoEquipKnife: applied.
+2026-07-27 23:11:48.954 +03:00 [EROR] plugin:Patches - Bot AI 'EscapeFromFlames_OnEnter_NoEquipKnife': signature not found.
+2026-07-27 23:11:48.955 +03:00 [EROR] plugin:Patches - Bot AI EscapeFromFlames_OnEnter_NoEquipKnife: FAILED.
+2026-07-27 23:11:48.958 +03:00 [INFO] plugin:Patches - Bot AI 'PlantBombLookAtPriorityLow' patched at 0x720702680BEF (5 bytes).
+2026-07-27 23:11:48.958 +03:00 [INFO] plugin:Patches - Bot AI PlantBombLookAtPriorityLow: applied.
+2026-07-27 23:11:48.960 +03:00 [INFO] plugin:Patches - Bot AI 'DefuseBombLookAtPriorityLow' patched at 0x720702682698 (5 bytes).
+2026-07-27 23:11:48.960 +03:00 [INFO] plugin:Patches - Bot AI DefuseBombLookAtPriorityLow: applied.
+2026-07-27 23:11:48.981 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBomb_SkipIsVisibleCheck': signature not found.
+2026-07-27 23:11:48.981 +03:00 [EROR] plugin:Patches - Bot AI DefuseBomb_SkipIsVisibleCheck: FAILED.
+2026-07-27 23:11:49.001 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_SkipFireRateCheck': signature not found.
+2026-07-27 23:11:49.001 +03:00 [EROR] plugin:Patches - Bot AI AttackState_SkipFireRateCheck: FAILED.
+2026-07-27 23:11:49.002 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipSteadyFireShortcut' patched at 0x72070268DE67 (6 bytes).
+2026-07-27 23:11:49.002 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipSteadyFireShortcut: applied.
+2026-07-27 23:11:49.003 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipZoomFireShortcut' patched at 0x72070268E19E (6 bytes).
+2026-07-27 23:11:49.003 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipZoomFireShortcut: applied.
+2026-07-27 23:11:49.004 +03:00 [INFO] plugin:Patches - Bot AI 'SprayAllDistances_ForceHoldTrigger' patched at 0x72070268E3BB (5 bytes).
+2026-07-27 23:11:49.004 +03:00 [INFO] plugin:Patches - Bot AI SprayAllDistances_ForceHoldTrigger: applied.
+2026-07-27 23:11:49.034 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_DodgeChance100_Always': signature not found.
+2026-07-27 23:11:49.034 +03:00 [EROR] plugin:Patches - Bot AI AttackState_DodgeChance100_Always: FAILED.
+2026-07-27 23:11:49.064 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_RetreatOnSniper_Disable': signature not found.
+2026-07-27 23:11:49.064 +03:00 [EROR] plugin:Patches - Bot AI AttackState_RetreatOnSniper_Disable: FAILED.
+2026-07-27 23:11:49.094 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_SkipSniperSpreadCheck': signature not found.
+2026-07-27 23:11:49.094 +03:00 [EROR] plugin:Patches - Bot AI AttackState_SkipSniperSpreadCheck: FAILED.
+2026-07-27 23:11:49.096 +03:00 [INFO] plugin:Patches - Bot AI 'AllSkill_KeepMoving_WhenSeeSniper' patched at 0x72070260CB8A (2 bytes).
+2026-07-27 23:11:49.096 +03:00 [INFO] plugin:Patches - Bot AI AllSkill_KeepMoving_WhenSeeSniper: applied.
+2026-07-27 23:11:49.105 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_CanStrafe_jne': signature not found.
+2026-07-27 23:11:49.105 +03:00 [EROR] plugin:Patches - Bot AI AttackState_CanStrafe_jne: FAILED.
+2026-07-27 23:11:49.116 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_DodgeDuringReload': signature not found.
+2026-07-27 23:11:49.116 +03:00 [EROR] plugin:Patches - Bot AI AttackState_DodgeDuringReload: FAILED.
+2026-07-27 23:11:49.118 +03:00 [INFO] plugin:Patches - Bot AI 'SniperCrouchDodge_jb' patched at 0x72070268C98F (6 bytes).
+2026-07-27 23:11:49.118 +03:00 [INFO] plugin:Patches - Bot AI SniperCrouchDodge_jb: applied.
+2026-07-27 23:11:49.121 +03:00 [INFO] plugin:Patches - Bot AI 'SniperDodge_SkipIsSniper_DodgeA' patched at 0x72070268CE2A (6 bytes).
+2026-07-27 23:11:49.121 +03:00 [INFO] plugin:Patches - Bot AI SniperDodge_SkipIsSniper_DodgeA: applied.
+2026-07-27 23:11:49.126 +03:00 [INFO] plugin:Patches - Bot AI 'LowSKill_JumpChance0' patched at 0x720702E5E1CD (2 bytes).
+2026-07-27 23:11:49.126 +03:00 [INFO] plugin:Patches - Bot AI LowSKill_JumpChance0: applied.
+2026-07-27 23:11:49.137 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_SkipIsMovingGate': signature not found.
+2026-07-27 23:11:49.137 +03:00 [EROR] plugin:Patches - Bot AI Vision_SkipIsMovingGate: FAILED.
+2026-07-27 23:11:49.146 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_AlwaysEnterApproachBody': signature not found.
+2026-07-27 23:11:49.146 +03:00 [EROR] plugin:Patches - Bot AI Vision_AlwaysEnterApproachBody: FAILED.
+2026-07-27 23:11:49.157 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_AlwaysWatchApproachPoints': signature not found.
+2026-07-27 23:11:49.157 +03:00 [EROR] plugin:Patches - Bot AI Vision_AlwaysWatchApproachPoints: FAILED.
+2026-07-27 23:11:49.168 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipSkillCheck': signature not found.
+2026-07-27 23:11:49.168 +03:00 [EROR] plugin:Patches - Bot AI Vision_ApproachBody_SkipSkillCheck: FAILED.
+2026-07-27 23:11:49.199 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipHidingSpotCheck': signature not found.
+2026-07-27 23:11:49.199 +03:00 [EROR] plugin:Patches - Bot AI Vision_ApproachBody_SkipHidingSpotCheck: FAILED.
+2026-07-27 23:11:49.200 +03:00 [INFO] plugin:Patches - Bot AI 'IsNoticable_AlwaysTrue' patched at 0x7207025E2B40 (3 bytes).
+2026-07-27 23:11:49.200 +03:00 [INFO] plugin:Patches - Bot AI IsNoticable_AlwaysTrue: applied.
+2026-07-27 23:11:49.228 +03:00 [EROR] plugin:Patches - Bot AI 'InViewCone_RemoveOuterFOV': signature not found.
+2026-07-27 23:11:49.228 +03:00 [EROR] plugin:Patches - Bot AI InViewCone_RemoveOuterFOV: FAILED.
+2026-07-27 23:11:49.255 +03:00 [EROR] plugin:Patches - Bot AI 'InViewCone_RemoveInnerFOV': signature not found.
+2026-07-27 23:11:49.255 +03:00 [EROR] plugin:Patches - Bot AI InViewCone_RemoveInnerFOV: FAILED.
+2026-07-27 23:11:49.257 +03:00 [INFO] plugin:Patches - Bot AI 'InvestigateNoise_SkipSelfDefenseCheck' patched at 0x72070269B0C4 (2 bytes).
+2026-07-27 23:11:49.257 +03:00 [INFO] plugin:Patches - Bot AI InvestigateNoise_SkipSelfDefenseCheck: applied.
+2026-07-27 23:11:49.267 +03:00 [EROR] plugin:Patches - Bot AI 'OnAudibleEvent_GlobalHearRange': signature not found.
+2026-07-27 23:11:49.267 +03:00 [EROR] plugin:Patches - Bot AI OnAudibleEvent_GlobalHearRange: FAILED.
+2026-07-27 23:11:49.297 +03:00 [EROR] plugin:Patches - Bot AI 'TBot_BombsiteSearch_UseKnownPlantedSite': signature not found.
+2026-07-27 23:11:49.297 +03:00 [EROR] plugin:Patches - Bot AI TBot_BombsiteSearch_UseKnownPlantedSite: FAILED.
+2026-07-27 23:11:49.299 +03:00 [INFO] plugin:Patches - Bot AI 'BombPickup_CT_GlobalHearRange' patched at 0x7207026828E1 (2 bytes).
+2026-07-27 23:11:49.299 +03:00 [INFO] plugin:Patches - Bot AI BombPickup_CT_GlobalHearRange: applied.
+2026-07-27 23:11:49.300 +03:00 [INFO] plugin:Patches - Bot AI 'BombBeep_CT_GlobalHearRange' patched at 0x7207025EBE89 (6 bytes).
+2026-07-27 23:11:49.300 +03:00 [INFO] plugin:Patches - Bot AI BombBeep_CT_GlobalHearRange: applied.
+2026-07-27 23:11:49.329 +03:00 [EROR] plugin:Patches - Bot AI 'OnBombPlanted_AllBotsLearnSite': signature not found.
+2026-07-27 23:11:49.329 +03:00 [EROR] plugin:Patches - Bot AI OnBombPlanted_AllBotsLearnSite: FAILED.
+2026-07-27 23:11:49.332 +03:00 [INFO] plugin:Patches - Bot AI 'CT_Defuse_EngageAndInvestigate' patched at 0x720702685F1E (5 bytes).
+2026-07-27 23:11:49.332 +03:00 [INFO] plugin:Patches - Bot AI CT_Defuse_EngageAndInvestigate: applied.
+2026-07-27 23:11:49.341 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBombState_OnUpdate_EngageAndInvestigate': signature not found.
+2026-07-27 23:11:49.341 +03:00 [EROR] plugin:Patches - Bot AI DefuseBombState_OnUpdate_EngageAndInvestigate: FAILED.
+2026-07-27 23:11:49.351 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBombState_OnEnter_EngageAndInvestigate': signature not found.
+2026-07-27 23:11:49.351 +03:00 [EROR] plugin:Patches - Bot AI DefuseBombState_OnEnter_EngageAndInvestigate: FAILED.
+2026-07-27 23:11:49.380 +03:00 [EROR] plugin:Patches - Bot AI 'FlashbangAvoidance_Disable': signature not found.
+2026-07-27 23:11:49.380 +03:00 [EROR] plugin:Patches - Bot AI FlashbangAvoidance_Disable: FAILED.
+2026-07-27 23:11:49.381 +03:00 [INFO] plugin:Patches - Bot AI Applied 18/40 patches.
+2026-07-27 23:11:49.381 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Patches - Bot AI
+2026-07-27 23:11:49.389 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotBuy
+2026-07-27 23:11:49.390 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotBuyPatch
+2026-07-27 23:11:49.397 +03:00 [INFO] (cssharp:PluginContext) Loading plugin PlayerSettings
+2026-07-27 23:11:49.439 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin PlayerSettings [Core]
+2026-07-27 23:11:49.446 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2_ExecAfter
+2026-07-27 23:11:49.448 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2_ExecAfter
+2026-07-27 23:11:49.460 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotState
+2026-07-27 23:11:49.465 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Smarter-Bot
+2026-07-27 23:11:49.471 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotControllerImpl
+2026-07-27 23:11:49.473 +03:00 [EROR] (cssharp:PluginContext) Failed to load plugin BotControllerImpl
+System.DllNotFoundException: Unable to load shared library 'BotController' or one of its dependencies. In order to help diagnose loading problems, consider using a tool like strace. If you're using glibc, consider setting the LD_DEBUG environment variable: 
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController: cannot open shared object file: No such file or directory
+
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerImpl.BotControllerPlugin.Load(Boolean hotReload)
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.Load(Boolean hotReload) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 236
+2026-07-27 23:11:49.478 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotControllerImpl
+2026-07-27 23:11:49.479 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotControllerImpl
+2026-07-27 23:11:49.486 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RoundDamageRecap
+2026-07-27 23:11:49.487 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RoundDamageRecap
+2026-07-27 23:11:49.494 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotHiderImpl
+2026-07-27 23:11:49.620 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotHiderImpl
+2026-07-27 23:11:49.635 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2-SimpleAdmin
+2026-07-27 23:11:49.759 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2-SimpleAdmin (RELEASE)
+2026-07-27 23:11:49.769 +03:00 [INFO] (cssharp:PluginContext) Loading plugin NadeSystem
+2026-07-27 23:11:49.830 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin NadeSystem
+2026-07-27 23:11:49.835 +03:00 [INFO] (cssharp:PluginContext) Loading plugin AgdsRandomizer
+2026-07-27 23:11:49.943 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin AgdsRandomizer
+2026-07-27 23:11:49.949 +03:00 [INFO] (cssharp:PluginContext) Loading plugin MenuManagerCore
+2026-07-27 23:11:49.958 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin MenuManager [Core]
+2026-07-27 23:11:50.022 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.InvalidOperationException: Nullable object must have a value.
+   at RayTraceImpl.NativeBridge.Initialize() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 173
+   at RayTraceImpl.RayTraceImpl.OnMetamodAllPluginsLoaded() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 51
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.BasePlugin.<>c__DisplayClass56_0`1.<RegisterListener>b__2(ScriptContext context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/BasePlugin.cs:line 305
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 86
+2026-07-27 23:11:50.117 +03:00 [WARN] plugin:CS2-SimpleAdmin (RELEASE) Plugin is outdated! Check https://github.com/daffyyyy/CS2-SimpleAdmin
+2026-07-27 23:11:52.792 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_ban` with aliases: `css_ban`
+2026-07-27 23:11:52.793 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addban` with aliases: `css_addban`
+2026-07-27 23:11:52.793 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_banip` with aliases: `css_banip`
+2026-07-27 23:11:52.793 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unban` with aliases: `css_unban`
+2026-07-27 23:11:52.793 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_warn` with aliases: `css_warn`
+2026-07-27 23:11:52.793 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unwarn` with aliases: `css_unwarn`
+2026-07-27 23:11:52.793 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_asay` with aliases: `css_asay`
+2026-07-27 23:11:52.793 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_cssay` with aliases: `css_cssay`
+2026-07-27 23:11:52.793 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_say` with aliases: `css_say`
+2026-07-27 23:11:52.793 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_psay` with aliases: `css_psay`
+2026-07-27 23:11:52.793 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_csay` with aliases: `css_csay`
+2026-07-27 23:11:52.793 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_hsay` with aliases: `css_hsay`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_penalties` with aliases: `css_penalties, css_mypenalties, css_comms`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_admin` with aliases: `css_admin`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_adminhelp` with aliases: `css_adminhelp`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addadmin` with aliases: `css_addadmin`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_deladmin` with aliases: `css_deladmin`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addgroup` with aliases: `css_addgroup`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_delgroup` with aliases: `css_delgroup`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_reloadadmins` with aliases: `css_reloadadmins`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_reloadbans` with aliases: `css_reloadbans`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_hide` with aliases: `css_hide, css_stealth`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_hidecomms` with aliases: `css_hidecomms`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_who` with aliases: `css_who`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_disconnected` with aliases: `css_disconnected, css_last`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_warns` with aliases: `css_warns`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_players` with aliases: `css_players`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_kick` with aliases: `css_kick`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_map` with aliases: `css_map, css_changemap`
+2026-07-27 23:11:52.794 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_wsmap` with aliases: `css_wsmap, css_changewsmap, css_workshop`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_cvar` with aliases: `css_cvar`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_rcon` with aliases: `css_rcon`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_rr` with aliases: `css_rr, css_rg, css_restart, css_restartgame`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_gag` with aliases: `css_gag`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addgag` with aliases: `css_addgag`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_ungag` with aliases: `css_ungag`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_mute` with aliases: `css_mute`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addmute` with aliases: `css_addmute`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unmute` with aliases: `css_unmute`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_silence` with aliases: `css_silence`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addsilence` with aliases: `css_addsilence`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unsilence` with aliases: `css_unsilence`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_vote` with aliases: `css_vote`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_slay` with aliases: `css_slay`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_slap` with aliases: `css_slap`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_team` with aliases: `css_team`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_rename` with aliases: `css_rename`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_prename` with aliases: `css_prename`
+2026-07-27 23:11:52.795 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_resize` with aliases: `css_resize, css_size`
+2026-07-27 23:11:52.796 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_tp` with aliases: `css_tp, css_tpto, css_goto`
+2026-07-27 23:11:52.796 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_bring` with aliases: `css_bring, css_tphere`
+2026-07-27 23:11:52.796 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_pluginsmanager` with aliases: `css_pluginsmanager, css_pluginmanager`
+2026-07-27 23:11:52.796 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_adminvoice` with aliases: `css_adminvoice, css_listenall`
+2026-07-27 23:11:53.335 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Loaded server with ip 31.43.104.167
+2026-07-27 23:11:56.354 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Loaded admins!
+2026-07-27 23:11:58.357 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 23:12:00.357 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 23:13:03.401 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) [BAN CHECK] Player Greedy Wizard (76561199568731135) IP: 172.18.0.1 - BanType: 1 - CheckMultiAccounts: True - isBanned: False
+2026-07-27 23:13:05.630 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) [BAN CHECK] Player Greedy Wizard (76561199568731135) IP: 172.18.0.1 - BanType: 1 - CheckMultiAccounts: True - isBanned: False
+2026-07-27 23:33:15.380 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) [BAN CHECK] Player Greedy Wizard (76561199568731135) IP: 172.18.0.1 - BanType: 1 - CheckMultiAccounts: True - isBanned: False
+2026-07-27 23:33:17.620 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) [BAN CHECK] Player Greedy Wizard (76561199568731135) IP: 172.18.0.1 - BanType: 1 - CheckMultiAccounts: True - isBanned: False
+2026-07-27 23:55:36.493 +03:00 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+2026-07-27 23:55:36.556 +03:00 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+2026-07-27 23:55:36.558 +03:00 [INFO] (cssharp:GameDataProvider) Successfully loaded 46 game data entries from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+2026-07-27 23:55:36.560 +03:00 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admins.json
+2026-07-27 23:55:36.567 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 23:55:36.567 +03:00 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+2026-07-27 23:55:36.568 +03:00 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+2026-07-27 23:55:36.725 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAimImprover
+2026-07-27 23:55:36.760 +03:00 [EROR] plugin:BotAimImprover [BotAimImprover] Fatal error during Load() (signature broken?). Plugin inactive.
+System.InvalidOperationException: PickNewAimSpot signature resolved to zero address.
+   at BotAimImprover.BotAimImprover.Load(Boolean hotReload) in C:\Games\BETTERBOTS\FINAL\BotAimImprover\BotAimImprover.cs:line 171
+2026-07-27 23:55:36.768 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotAimImprover
+2026-07-27 23:55:36.787 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RayTraceImpl
+2026-07-27 23:55:36.789 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RayTraceImpl
+2026-07-27 23:55:36.793 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-07-27 23:55:36.796 +03:00 [INFO] plugin:Patches - Bot AI Bot AI Patches loading...
+2026-07-27 23:55:36.814 +03:00 [INFO] plugin:Patches - Bot AI 'HasVisitedEnemySpawn' patched at 0x7D25331D79A0 (7 bytes).
+2026-07-27 23:55:36.814 +03:00 [INFO] plugin:Patches - Bot AI HasVisitedEnemySpawn: applied.
+2026-07-27 23:55:36.819 +03:00 [INFO] plugin:Patches - Bot AI 'GameState_Reset' patched at 0x7D2532E9E1EE (8 bytes).
+2026-07-27 23:55:36.819 +03:00 [INFO] plugin:Patches - Bot AI GameState_Reset: applied.
+2026-07-27 23:55:36.822 +03:00 [INFO] plugin:Patches - Bot AI 'Idle_IsSafeAlwaysFalse' patched at 0x7D25326872C2 (2 bytes).
+2026-07-27 23:55:36.822 +03:00 [INFO] plugin:Patches - Bot AI Idle_IsSafeAlwaysFalse: applied.
+2026-07-27 23:55:36.831 +03:00 [EROR] plugin:Patches - Bot AI 'EscapeFromBomb_OnEnter_NoEquipKnife': signature not found.
+2026-07-27 23:55:36.831 +03:00 [EROR] plugin:Patches - Bot AI EscapeFromBomb_OnEnter_NoEquipKnife: FAILED.
+2026-07-27 23:55:36.834 +03:00 [INFO] plugin:Patches - Bot AI 'EscapeFromBomb_OnUpdate_NoEquipKnife' patched at 0x7D2532684119 (5 bytes).
+2026-07-27 23:55:36.834 +03:00 [INFO] plugin:Patches - Bot AI EscapeFromBomb_OnUpdate_NoEquipKnife: applied.
+2026-07-27 23:55:36.844 +03:00 [EROR] plugin:Patches - Bot AI 'EscapeFromFlames_OnEnter_NoEquipKnife': signature not found.
+2026-07-27 23:55:36.844 +03:00 [EROR] plugin:Patches - Bot AI EscapeFromFlames_OnEnter_NoEquipKnife: FAILED.
+2026-07-27 23:55:36.846 +03:00 [INFO] plugin:Patches - Bot AI 'PlantBombLookAtPriorityLow' patched at 0x7D2532680BEF (5 bytes).
+2026-07-27 23:55:36.847 +03:00 [INFO] plugin:Patches - Bot AI PlantBombLookAtPriorityLow: applied.
+2026-07-27 23:55:36.848 +03:00 [INFO] plugin:Patches - Bot AI 'DefuseBombLookAtPriorityLow' patched at 0x7D2532682698 (5 bytes).
+2026-07-27 23:55:36.848 +03:00 [INFO] plugin:Patches - Bot AI DefuseBombLookAtPriorityLow: applied.
+2026-07-27 23:55:36.872 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBomb_SkipIsVisibleCheck': signature not found.
+2026-07-27 23:55:36.872 +03:00 [EROR] plugin:Patches - Bot AI DefuseBomb_SkipIsVisibleCheck: FAILED.
+2026-07-27 23:55:36.892 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_SkipFireRateCheck': signature not found.
+2026-07-27 23:55:36.892 +03:00 [EROR] plugin:Patches - Bot AI AttackState_SkipFireRateCheck: FAILED.
+2026-07-27 23:55:36.893 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipSteadyFireShortcut' patched at 0x7D253268DE67 (6 bytes).
+2026-07-27 23:55:36.893 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipSteadyFireShortcut: applied.
+2026-07-27 23:55:36.895 +03:00 [INFO] plugin:Patches - Bot AI 'AttackState_SkipZoomFireShortcut' patched at 0x7D253268E19E (6 bytes).
+2026-07-27 23:55:36.895 +03:00 [INFO] plugin:Patches - Bot AI AttackState_SkipZoomFireShortcut: applied.
+2026-07-27 23:55:36.896 +03:00 [INFO] plugin:Patches - Bot AI 'SprayAllDistances_ForceHoldTrigger' patched at 0x7D253268E3BB (5 bytes).
+2026-07-27 23:55:36.896 +03:00 [INFO] plugin:Patches - Bot AI SprayAllDistances_ForceHoldTrigger: applied.
+2026-07-27 23:55:36.926 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_DodgeChance100_Always': signature not found.
+2026-07-27 23:55:36.926 +03:00 [EROR] plugin:Patches - Bot AI AttackState_DodgeChance100_Always: FAILED.
+2026-07-27 23:55:36.955 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_RetreatOnSniper_Disable': signature not found.
+2026-07-27 23:55:36.955 +03:00 [EROR] plugin:Patches - Bot AI AttackState_RetreatOnSniper_Disable: FAILED.
+2026-07-27 23:55:36.986 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_SkipSniperSpreadCheck': signature not found.
+2026-07-27 23:55:36.986 +03:00 [EROR] plugin:Patches - Bot AI AttackState_SkipSniperSpreadCheck: FAILED.
+2026-07-27 23:55:36.988 +03:00 [INFO] plugin:Patches - Bot AI 'AllSkill_KeepMoving_WhenSeeSniper' patched at 0x7D253260CB8A (2 bytes).
+2026-07-27 23:55:36.988 +03:00 [INFO] plugin:Patches - Bot AI AllSkill_KeepMoving_WhenSeeSniper: applied.
+2026-07-27 23:55:36.997 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_CanStrafe_jne': signature not found.
+2026-07-27 23:55:36.997 +03:00 [EROR] plugin:Patches - Bot AI AttackState_CanStrafe_jne: FAILED.
+2026-07-27 23:55:37.008 +03:00 [EROR] plugin:Patches - Bot AI 'AttackState_DodgeDuringReload': signature not found.
+2026-07-27 23:55:37.008 +03:00 [EROR] plugin:Patches - Bot AI AttackState_DodgeDuringReload: FAILED.
+2026-07-27 23:55:37.010 +03:00 [INFO] plugin:Patches - Bot AI 'SniperCrouchDodge_jb' patched at 0x7D253268C98F (6 bytes).
+2026-07-27 23:55:37.010 +03:00 [INFO] plugin:Patches - Bot AI SniperCrouchDodge_jb: applied.
+2026-07-27 23:55:37.014 +03:00 [INFO] plugin:Patches - Bot AI 'SniperDodge_SkipIsSniper_DodgeA' patched at 0x7D253268CE2A (6 bytes).
+2026-07-27 23:55:37.014 +03:00 [INFO] plugin:Patches - Bot AI SniperDodge_SkipIsSniper_DodgeA: applied.
+2026-07-27 23:55:37.019 +03:00 [INFO] plugin:Patches - Bot AI 'LowSKill_JumpChance0' patched at 0x7D2532E5E1CD (2 bytes).
+2026-07-27 23:55:37.019 +03:00 [INFO] plugin:Patches - Bot AI LowSKill_JumpChance0: applied.
+2026-07-27 23:55:37.030 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_SkipIsMovingGate': signature not found.
+2026-07-27 23:55:37.030 +03:00 [EROR] plugin:Patches - Bot AI Vision_SkipIsMovingGate: FAILED.
+2026-07-27 23:55:37.040 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_AlwaysEnterApproachBody': signature not found.
+2026-07-27 23:55:37.040 +03:00 [EROR] plugin:Patches - Bot AI Vision_AlwaysEnterApproachBody: FAILED.
+2026-07-27 23:55:37.051 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_AlwaysWatchApproachPoints': signature not found.
+2026-07-27 23:55:37.051 +03:00 [EROR] plugin:Patches - Bot AI Vision_AlwaysWatchApproachPoints: FAILED.
+2026-07-27 23:55:37.062 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipSkillCheck': signature not found.
+2026-07-27 23:55:37.062 +03:00 [EROR] plugin:Patches - Bot AI Vision_ApproachBody_SkipSkillCheck: FAILED.
+2026-07-27 23:55:37.093 +03:00 [EROR] plugin:Patches - Bot AI 'Vision_ApproachBody_SkipHidingSpotCheck': signature not found.
+2026-07-27 23:55:37.094 +03:00 [EROR] plugin:Patches - Bot AI Vision_ApproachBody_SkipHidingSpotCheck: FAILED.
+2026-07-27 23:55:37.095 +03:00 [INFO] plugin:Patches - Bot AI 'IsNoticable_AlwaysTrue' patched at 0x7D25325E2B40 (3 bytes).
+2026-07-27 23:55:37.095 +03:00 [INFO] plugin:Patches - Bot AI IsNoticable_AlwaysTrue: applied.
+2026-07-27 23:55:37.125 +03:00 [EROR] plugin:Patches - Bot AI 'InViewCone_RemoveOuterFOV': signature not found.
+2026-07-27 23:55:37.125 +03:00 [EROR] plugin:Patches - Bot AI InViewCone_RemoveOuterFOV: FAILED.
+2026-07-27 23:55:37.151 +03:00 [EROR] plugin:Patches - Bot AI 'InViewCone_RemoveInnerFOV': signature not found.
+2026-07-27 23:55:37.151 +03:00 [EROR] plugin:Patches - Bot AI InViewCone_RemoveInnerFOV: FAILED.
+2026-07-27 23:55:37.153 +03:00 [INFO] plugin:Patches - Bot AI 'InvestigateNoise_SkipSelfDefenseCheck' patched at 0x7D253269B0C4 (2 bytes).
+2026-07-27 23:55:37.153 +03:00 [INFO] plugin:Patches - Bot AI InvestigateNoise_SkipSelfDefenseCheck: applied.
+2026-07-27 23:55:37.163 +03:00 [EROR] plugin:Patches - Bot AI 'OnAudibleEvent_GlobalHearRange': signature not found.
+2026-07-27 23:55:37.163 +03:00 [EROR] plugin:Patches - Bot AI OnAudibleEvent_GlobalHearRange: FAILED.
+2026-07-27 23:55:37.192 +03:00 [EROR] plugin:Patches - Bot AI 'TBot_BombsiteSearch_UseKnownPlantedSite': signature not found.
+2026-07-27 23:55:37.192 +03:00 [EROR] plugin:Patches - Bot AI TBot_BombsiteSearch_UseKnownPlantedSite: FAILED.
+2026-07-27 23:55:37.194 +03:00 [INFO] plugin:Patches - Bot AI 'BombPickup_CT_GlobalHearRange' patched at 0x7D25326828E1 (2 bytes).
+2026-07-27 23:55:37.194 +03:00 [INFO] plugin:Patches - Bot AI BombPickup_CT_GlobalHearRange: applied.
+2026-07-27 23:55:37.195 +03:00 [INFO] plugin:Patches - Bot AI 'BombBeep_CT_GlobalHearRange' patched at 0x7D25325EBE89 (6 bytes).
+2026-07-27 23:55:37.195 +03:00 [INFO] plugin:Patches - Bot AI BombBeep_CT_GlobalHearRange: applied.
+2026-07-27 23:55:37.225 +03:00 [EROR] plugin:Patches - Bot AI 'OnBombPlanted_AllBotsLearnSite': signature not found.
+2026-07-27 23:55:37.225 +03:00 [EROR] plugin:Patches - Bot AI OnBombPlanted_AllBotsLearnSite: FAILED.
+2026-07-27 23:55:37.228 +03:00 [INFO] plugin:Patches - Bot AI 'CT_Defuse_EngageAndInvestigate' patched at 0x7D2532685F1E (5 bytes).
+2026-07-27 23:55:37.228 +03:00 [INFO] plugin:Patches - Bot AI CT_Defuse_EngageAndInvestigate: applied.
+2026-07-27 23:55:37.238 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBombState_OnUpdate_EngageAndInvestigate': signature not found.
+2026-07-27 23:55:37.238 +03:00 [EROR] plugin:Patches - Bot AI DefuseBombState_OnUpdate_EngageAndInvestigate: FAILED.
+2026-07-27 23:55:37.247 +03:00 [EROR] plugin:Patches - Bot AI 'DefuseBombState_OnEnter_EngageAndInvestigate': signature not found.
+2026-07-27 23:55:37.247 +03:00 [EROR] plugin:Patches - Bot AI DefuseBombState_OnEnter_EngageAndInvestigate: FAILED.
+2026-07-27 23:55:37.275 +03:00 [EROR] plugin:Patches - Bot AI 'FlashbangAvoidance_Disable': signature not found.
+2026-07-27 23:55:37.276 +03:00 [EROR] plugin:Patches - Bot AI FlashbangAvoidance_Disable: FAILED.
+2026-07-27 23:55:37.276 +03:00 [INFO] plugin:Patches - Bot AI Applied 18/40 patches.
+2026-07-27 23:55:37.276 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Patches - Bot AI
+2026-07-27 23:55:37.280 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotBuy
+2026-07-27 23:55:37.282 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotBuyPatch
+2026-07-27 23:55:37.286 +03:00 [INFO] (cssharp:PluginContext) Loading plugin PlayerSettings
+2026-07-27 23:55:37.319 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin PlayerSettings [Core]
+2026-07-27 23:55:37.324 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2_ExecAfter
+2026-07-27 23:55:37.325 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2_ExecAfter
+2026-07-27 23:55:37.331 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotState
+2026-07-27 23:55:37.340 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Smarter-Bot
+2026-07-27 23:55:37.344 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotControllerImpl
+2026-07-27 23:55:37.346 +03:00 [EROR] (cssharp:PluginContext) Failed to load plugin BotControllerImpl
+System.DllNotFoundException: Unable to load shared library 'BotController' or one of its dependencies. In order to help diagnose loading problems, consider using a tool like strace. If you're using glibc, consider setting the LD_DEBUG environment variable: 
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController: cannot open shared object file: No such file or directory
+
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerImpl.BotControllerPlugin.Load(Boolean hotReload)
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.Load(Boolean hotReload) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 236
+2026-07-27 23:55:37.350 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotControllerImpl
+2026-07-27 23:55:37.352 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotControllerImpl
+2026-07-27 23:55:37.356 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RoundDamageRecap
+2026-07-27 23:55:37.357 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RoundDamageRecap
+2026-07-27 23:55:37.361 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotHiderImpl
+2026-07-27 23:55:37.492 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotHiderImpl
+2026-07-27 23:55:37.507 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2-SimpleAdmin
+2026-07-27 23:55:37.629 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2-SimpleAdmin (RELEASE)
+2026-07-27 23:55:37.635 +03:00 [INFO] (cssharp:PluginContext) Loading plugin NadeSystem
+2026-07-27 23:55:37.680 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin NadeSystem
+2026-07-27 23:55:37.684 +03:00 [INFO] (cssharp:PluginContext) Loading plugin AgdsRandomizer
+2026-07-27 23:55:37.787 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin AgdsRandomizer
+2026-07-27 23:55:37.791 +03:00 [INFO] (cssharp:PluginContext) Loading plugin MenuManagerCore
+2026-07-27 23:55:37.800 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin MenuManager [Core]
+2026-07-27 23:55:37.858 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.InvalidOperationException: Nullable object must have a value.
+   at RayTraceImpl.NativeBridge.Initialize() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 173
+   at RayTraceImpl.RayTraceImpl.OnMetamodAllPluginsLoaded() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 51
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.BasePlugin.<>c__DisplayClass56_0`1.<RegisterListener>b__2(ScriptContext context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/BasePlugin.cs:line 305
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 86
+2026-07-27 23:55:37.928 +03:00 [WARN] plugin:CS2-SimpleAdmin (RELEASE) Plugin is outdated! Check https://github.com/daffyyyy/CS2-SimpleAdmin
+2026-07-27 23:55:40.872 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_ban` with aliases: `css_ban`
+2026-07-27 23:55:40.873 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addban` with aliases: `css_addban`
+2026-07-27 23:55:40.873 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_banip` with aliases: `css_banip`
+2026-07-27 23:55:40.873 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unban` with aliases: `css_unban`
+2026-07-27 23:55:40.873 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_warn` with aliases: `css_warn`
+2026-07-27 23:55:40.873 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unwarn` with aliases: `css_unwarn`
+2026-07-27 23:55:40.873 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_asay` with aliases: `css_asay`
+2026-07-27 23:55:40.874 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_cssay` with aliases: `css_cssay`
+2026-07-27 23:55:40.874 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_say` with aliases: `css_say`
+2026-07-27 23:55:40.874 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_psay` with aliases: `css_psay`
+2026-07-27 23:55:40.875 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_csay` with aliases: `css_csay`
+2026-07-27 23:55:40.875 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_hsay` with aliases: `css_hsay`
+2026-07-27 23:55:40.875 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_penalties` with aliases: `css_penalties, css_mypenalties, css_comms`
+2026-07-27 23:55:40.875 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_admin` with aliases: `css_admin`
+2026-07-27 23:55:40.875 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_adminhelp` with aliases: `css_adminhelp`
+2026-07-27 23:55:40.875 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addadmin` with aliases: `css_addadmin`
+2026-07-27 23:55:40.875 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_deladmin` with aliases: `css_deladmin`
+2026-07-27 23:55:40.876 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addgroup` with aliases: `css_addgroup`
+2026-07-27 23:55:40.876 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_delgroup` with aliases: `css_delgroup`
+2026-07-27 23:55:40.876 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_reloadadmins` with aliases: `css_reloadadmins`
+2026-07-27 23:55:40.876 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_reloadbans` with aliases: `css_reloadbans`
+2026-07-27 23:55:40.876 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_hide` with aliases: `css_hide, css_stealth`
+2026-07-27 23:55:40.876 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_hidecomms` with aliases: `css_hidecomms`
+2026-07-27 23:55:40.876 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_who` with aliases: `css_who`
+2026-07-27 23:55:40.876 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_disconnected` with aliases: `css_disconnected, css_last`
+2026-07-27 23:55:40.876 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_warns` with aliases: `css_warns`
+2026-07-27 23:55:40.877 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_players` with aliases: `css_players`
+2026-07-27 23:55:40.877 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_kick` with aliases: `css_kick`
+2026-07-27 23:55:40.877 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_map` with aliases: `css_map, css_changemap`
+2026-07-27 23:55:40.877 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_wsmap` with aliases: `css_wsmap, css_changewsmap, css_workshop`
+2026-07-27 23:55:40.877 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_cvar` with aliases: `css_cvar`
+2026-07-27 23:55:40.877 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_rcon` with aliases: `css_rcon`
+2026-07-27 23:55:40.877 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_rr` with aliases: `css_rr, css_rg, css_restart, css_restartgame`
+2026-07-27 23:55:40.877 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_gag` with aliases: `css_gag`
+2026-07-27 23:55:40.877 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addgag` with aliases: `css_addgag`
+2026-07-27 23:55:40.877 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_ungag` with aliases: `css_ungag`
+2026-07-27 23:55:40.877 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_mute` with aliases: `css_mute`
+2026-07-27 23:55:40.877 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addmute` with aliases: `css_addmute`
+2026-07-27 23:55:40.878 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unmute` with aliases: `css_unmute`
+2026-07-27 23:55:40.878 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_silence` with aliases: `css_silence`
+2026-07-27 23:55:40.878 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_addsilence` with aliases: `css_addsilence`
+2026-07-27 23:55:40.878 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_unsilence` with aliases: `css_unsilence`
+2026-07-27 23:55:40.878 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_vote` with aliases: `css_vote`
+2026-07-27 23:55:40.878 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_slay` with aliases: `css_slay`
+2026-07-27 23:55:40.878 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_slap` with aliases: `css_slap`
+2026-07-27 23:55:40.878 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_team` with aliases: `css_team`
+2026-07-27 23:55:40.878 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_rename` with aliases: `css_rename`
+2026-07-27 23:55:40.878 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_prename` with aliases: `css_prename`
+2026-07-27 23:55:40.878 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_resize` with aliases: `css_resize, css_size`
+2026-07-27 23:55:40.878 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_tp` with aliases: `css_tp, css_tpto, css_goto`
+2026-07-27 23:55:40.878 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_bring` with aliases: `css_bring, css_tphere`
+2026-07-27 23:55:40.878 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_pluginsmanager` with aliases: `css_pluginsmanager, css_pluginmanager`
+2026-07-27 23:55:40.879 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Registering command: `css_adminvoice` with aliases: `css_adminvoice, css_listenall`
+2026-07-27 23:55:42.415 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Loaded server with ip 31.43.104.167
+2026-07-27 23:55:44.412 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) Loaded admins!
+2026-07-27 23:55:46.414 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 23:55:48.413 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 23:55:48.972 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) [BAN CHECK] Player Greedy Wizard (76561199568731135) IP: 172.18.0.1 - BanType: 1 - CheckMultiAccounts: True - isBanned: False
+2026-07-27 23:55:51.173 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) [BAN CHECK] Player Greedy Wizard (76561199568731135) IP: 172.18.0.1 - BanType: 1 - CheckMultiAccounts: True - isBanned: False
+2026-07-27 23:56:22.013 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RetakesPlugin
+2026-07-27 23:56:22.021 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Retakes Plugin
+2026-07-27 23:56:22.027 +03:00 [INFO] (cssharp:PluginContext) Loading plugin InstadefusePlugin
+2026-07-27 23:56:22.032 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Instadefuse Plugin
+2026-07-27 23:56:22.038 +03:00 [INFO] (cssharp:PluginContext) Loading plugin ClutchAnnouncePlugin
+2026-07-27 23:56:22.040 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Clutch Announce Plugin
+2026-07-27 23:56:30.778 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) [BAN CHECK] Player Greedy Wizard (76561199568731135) IP: 172.18.0.1 - BanType: 1 - CheckMultiAccounts: True - isBanned: False
+2026-07-27 23:56:34.867 +03:00 [INFO] plugin:CS2-SimpleAdmin (RELEASE) [BAN CHECK] Player Greedy Wizard (76561199568731135) IP: 172.18.0.1 - BanType: 1 - CheckMultiAccounts: True - isBanned: False

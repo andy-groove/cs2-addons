@@ -1,0 +1,415 @@
+2026-07-27 21:33:13.882 +03:00 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+2026-07-27 21:33:13.952 +03:00 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+2026-07-27 21:33:13.955 +03:00 [INFO] (cssharp:GameDataProvider) Successfully loaded 46 game data entries from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+2026-07-27 21:33:13.956 +03:00 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admins.json
+2026-07-27 21:33:13.957 +03:00 [WARN] (cssharp:AdminManager) Admin data file not found. Skipping admin data load.
+2026-07-27 21:33:13.957 +03:00 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+2026-07-27 21:33:13.958 +03:00 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+2026-07-27 21:33:14.157 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAimImprover
+2026-07-27 21:33:14.183 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotAimImprover
+2026-07-27 21:33:14.202 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotRandomizer
+2026-07-27 21:33:14.428 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotRandomizer
+2026-07-27 21:33:14.433 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RayTraceImpl
+2026-07-27 21:33:14.434 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RayTraceImpl
+2026-07-27 21:33:14.439 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-07-27 21:33:14.543 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Patches - Bot AI
+2026-07-27 21:33:14.548 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotBuy
+2026-07-27 21:33:14.549 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotBuyPatch
+2026-07-27 21:33:14.562 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotState
+2026-07-27 21:33:14.568 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Smarter-Bot
+2026-07-27 21:33:14.572 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotControllerImpl
+2026-07-27 21:33:14.575 +03:00 [EROR] (cssharp:PluginContext) Failed to load plugin BotControllerImpl
+System.DllNotFoundException: Unable to load shared library 'BotController' or one of its dependencies. In order to help diagnose loading problems, consider using a tool like strace. If you're using glibc, consider setting the LD_DEBUG environment variable: 
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController: cannot open shared object file: No such file or directory
+
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerImpl.BotControllerPlugin.Load(Boolean hotReload)
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.Load(Boolean hotReload) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 236
+2026-07-27 21:33:14.581 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotControllerImpl
+2026-07-27 21:33:14.582 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotControllerImpl
+2026-07-27 21:33:14.586 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RoundDamageRecap
+2026-07-27 21:33:14.587 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RoundDamageRecap
+2026-07-27 21:33:14.591 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotHiderImpl
+2026-07-27 21:33:14.710 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotHiderImpl
+2026-07-27 21:33:14.716 +03:00 [INFO] (cssharp:PluginContext) Loading plugin NadeSystem
+2026-07-27 21:33:14.772 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin NadeSystem
+2026-07-27 21:33:14.828 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.InvalidOperationException: Nullable object must have a value.
+   at RayTraceImpl.NativeBridge.Initialize() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 173
+   at RayTraceImpl.RayTraceImpl.OnMetamodAllPluginsLoaded() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 51
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.BasePlugin.<>c__DisplayClass56_0`1.<RegisterListener>b__2(ScriptContext context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/BasePlugin.cs:line 305
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 86
+2026-07-27 21:34:54.596 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin Patches - Bot AI
+2026-07-27 21:34:54.596 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin Patches - Bot AI
+2026-07-27 21:34:54.598 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin Patches - Bot AI
+2026-07-27 21:34:54.600 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-07-27 21:34:54.703 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Patches - Bot AI
+2026-07-27 21:35:01.048 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin BotAimImprover
+2026-07-27 21:35:01.048 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotAimImprover
+2026-07-27 21:35:01.048 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotAimImprover
+2026-07-27 21:35:01.051 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAimImprover
+2026-07-27 21:35:01.069 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotAimImprover
+2026-07-27 21:35:01.507 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin RayTraceImpl
+2026-07-27 21:35:01.508 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin RayTraceImpl
+2026-07-27 21:35:01.510 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin RayTraceImpl
+2026-07-27 21:35:01.513 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RayTraceImpl
+2026-07-27 21:35:01.514 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RayTraceImpl
+2026-07-27 21:35:01.557 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin Patches - Bot AI
+2026-07-27 21:35:01.557 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin Patches - Bot AI
+2026-07-27 21:35:01.559 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin Patches - Bot AI
+2026-07-27 21:35:01.562 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-07-27 21:35:02.051 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Patches - Bot AI
+2026-07-27 21:35:02.052 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin BotBuyPatch
+2026-07-27 21:35:02.052 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotBuyPatch
+2026-07-27 21:35:02.052 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotBuyPatch
+2026-07-27 21:35:02.056 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotBuy
+2026-07-27 21:35:02.057 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotBuyPatch
+2026-07-27 21:35:02.057 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin Smarter-Bot
+2026-07-27 21:35:02.057 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin Smarter-Bot
+2026-07-27 21:35:02.058 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin Smarter-Bot
+2026-07-27 21:35:02.061 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotState
+2026-07-27 21:35:02.066 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Smarter-Bot
+2026-07-27 21:35:02.066 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin BotControllerImpl
+2026-07-27 21:35:02.067 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin RoundDamageRecap
+2026-07-27 21:35:02.067 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin RoundDamageRecap
+2026-07-27 21:35:02.067 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin RoundDamageRecap
+2026-07-27 21:35:02.069 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin BotHiderImpl
+2026-07-27 21:35:02.069 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotHiderImpl
+2026-07-27 21:35:02.078 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotHiderImpl
+2026-07-27 21:35:02.079 +03:00 [INFO] (cssharp:PluginContext) Reloading plugin NadeSystem
+2026-07-27 21:35:02.079 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin NadeSystem
+2026-07-27 21:35:02.079 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin NadeSystem
+2026-07-27 21:35:31.924 +03:00 [INFO] (cssharp:PluginContext) Plugin BotRandomizer has been deleted, unloading...
+2026-07-27 21:35:31.925 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotRandomizer
+2026-07-27 21:35:31.926 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotRandomizer
+2026-07-27 21:40:10.418 +03:00 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+2026-07-27 21:40:10.474 +03:00 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+2026-07-27 21:40:10.477 +03:00 [INFO] (cssharp:GameDataProvider) Successfully loaded 46 game data entries from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+2026-07-27 21:40:10.479 +03:00 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admins.json
+2026-07-27 21:40:10.484 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 21:40:10.485 +03:00 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+2026-07-27 21:40:10.485 +03:00 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+2026-07-27 21:40:10.628 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAimImprover
+2026-07-27 21:40:10.666 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotAimImprover
+2026-07-27 21:40:10.681 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RayTraceImpl
+2026-07-27 21:40:10.683 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RayTraceImpl
+2026-07-27 21:40:10.687 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-07-27 21:40:11.171 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Patches - Bot AI
+2026-07-27 21:40:11.175 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotBuy
+2026-07-27 21:40:11.176 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotBuyPatch
+2026-07-27 21:40:11.180 +03:00 [INFO] (cssharp:PluginContext) Loading plugin PlayerSettings
+2026-07-27 21:40:11.214 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin PlayerSettings [Core]
+2026-07-27 21:40:11.219 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2_ExecAfter
+2026-07-27 21:40:11.220 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2_ExecAfter
+2026-07-27 21:40:11.224 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotState
+2026-07-27 21:40:11.234 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Smarter-Bot
+2026-07-27 21:40:11.238 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotControllerImpl
+2026-07-27 21:40:11.240 +03:00 [EROR] (cssharp:PluginContext) Failed to load plugin BotControllerImpl
+System.DllNotFoundException: Unable to load shared library 'BotController' or one of its dependencies. In order to help diagnose loading problems, consider using a tool like strace. If you're using glibc, consider setting the LD_DEBUG environment variable: 
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController: cannot open shared object file: No such file or directory
+
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerImpl.BotControllerPlugin.Load(Boolean hotReload)
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.Load(Boolean hotReload) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 236
+2026-07-27 21:40:11.242 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotControllerImpl
+2026-07-27 21:40:11.243 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotControllerImpl
+2026-07-27 21:40:11.247 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RoundDamageRecap
+2026-07-27 21:40:11.248 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RoundDamageRecap
+2026-07-27 21:40:11.252 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotHiderImpl
+2026-07-27 21:40:11.369 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotHiderImpl
+2026-07-27 21:40:11.381 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2-SimpleAdmin
+2026-07-27 21:40:11.493 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2-SimpleAdmin (RELEASE)
+2026-07-27 21:40:11.499 +03:00 [INFO] (cssharp:PluginContext) Loading plugin NadeSystem
+2026-07-27 21:40:11.540 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin NadeSystem
+2026-07-27 21:40:11.544 +03:00 [INFO] (cssharp:PluginContext) Loading plugin AgdsRandomizer
+2026-07-27 21:40:11.648 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin AgdsRandomizer
+2026-07-27 21:40:11.652 +03:00 [INFO] (cssharp:PluginContext) Loading plugin MenuManagerCore
+2026-07-27 21:40:11.663 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin MenuManager [Core]
+2026-07-27 21:40:11.713 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.InvalidOperationException: Nullable object must have a value.
+   at RayTraceImpl.NativeBridge.Initialize() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 173
+   at RayTraceImpl.RayTraceImpl.OnMetamodAllPluginsLoaded() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 51
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.BasePlugin.<>c__DisplayClass56_0`1.<RegisterListener>b__2(ScriptContext context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/BasePlugin.cs:line 305
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 86
+2026-07-27 21:40:19.461 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 21:40:21.464 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 22:05:42.921 +03:00 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+2026-07-27 22:05:42.968 +03:00 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+2026-07-27 22:05:42.971 +03:00 [INFO] (cssharp:GameDataProvider) Successfully loaded 46 game data entries from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+2026-07-27 22:05:42.973 +03:00 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admins.json
+2026-07-27 22:05:42.979 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 22:05:42.979 +03:00 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+2026-07-27 22:05:42.980 +03:00 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+2026-07-27 22:05:43.090 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAimImprover
+2026-07-27 22:05:43.129 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotAimImprover
+2026-07-27 22:05:43.144 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RayTraceImpl
+2026-07-27 22:05:43.146 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RayTraceImpl
+2026-07-27 22:05:43.150 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-07-27 22:05:43.635 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Patches - Bot AI
+2026-07-27 22:05:43.639 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotBuy
+2026-07-27 22:05:43.641 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotBuyPatch
+2026-07-27 22:05:43.645 +03:00 [INFO] (cssharp:PluginContext) Loading plugin PlayerSettings
+2026-07-27 22:05:43.672 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin PlayerSettings [Core]
+2026-07-27 22:05:43.676 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2_ExecAfter
+2026-07-27 22:05:43.677 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2_ExecAfter
+2026-07-27 22:05:43.686 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotState
+2026-07-27 22:05:43.691 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Smarter-Bot
+2026-07-27 22:05:43.694 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotControllerImpl
+2026-07-27 22:05:43.696 +03:00 [EROR] (cssharp:PluginContext) Failed to load plugin BotControllerImpl
+System.DllNotFoundException: Unable to load shared library 'BotController' or one of its dependencies. In order to help diagnose loading problems, consider using a tool like strace. If you're using glibc, consider setting the LD_DEBUG environment variable: 
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController: cannot open shared object file: No such file or directory
+
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerImpl.BotControllerPlugin.Load(Boolean hotReload)
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.Load(Boolean hotReload) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 236
+2026-07-27 22:05:43.699 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotControllerImpl
+2026-07-27 22:05:43.700 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotControllerImpl
+2026-07-27 22:05:43.704 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RoundDamageRecap
+2026-07-27 22:05:43.705 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RoundDamageRecap
+2026-07-27 22:05:43.708 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotHiderImpl
+2026-07-27 22:05:43.826 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotHiderImpl
+2026-07-27 22:05:43.838 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2-SimpleAdmin
+2026-07-27 22:05:43.944 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2-SimpleAdmin (RELEASE)
+2026-07-27 22:05:43.949 +03:00 [INFO] (cssharp:PluginContext) Loading plugin NadeSystem
+2026-07-27 22:05:43.990 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin NadeSystem
+2026-07-27 22:05:43.994 +03:00 [INFO] (cssharp:PluginContext) Loading plugin AgdsRandomizer
+2026-07-27 22:05:44.096 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin AgdsRandomizer
+2026-07-27 22:05:44.100 +03:00 [INFO] (cssharp:PluginContext) Loading plugin MenuManagerCore
+2026-07-27 22:05:44.108 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin MenuManager [Core]
+2026-07-27 22:05:44.158 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.InvalidOperationException: Nullable object must have a value.
+   at RayTraceImpl.NativeBridge.Initialize() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 173
+   at RayTraceImpl.RayTraceImpl.OnMetamodAllPluginsLoaded() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 51
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.BasePlugin.<>c__DisplayClass56_0`1.<RegisterListener>b__2(ScriptContext context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/BasePlugin.cs:line 305
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 86
+2026-07-27 22:05:52.089 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 22:05:54.082 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 22:08:20.695 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RetakesPlugin
+2026-07-27 22:08:20.702 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Retakes Plugin
+2026-07-27 22:08:20.707 +03:00 [INFO] (cssharp:PluginContext) Loading plugin InstadefusePlugin
+2026-07-27 22:08:20.709 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Instadefuse Plugin
+2026-07-27 22:08:20.715 +03:00 [INFO] (cssharp:PluginContext) Loading plugin ClutchAnnouncePlugin
+2026-07-27 22:08:20.716 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Clutch Announce Plugin
+2026-07-27 22:09:37.891 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.ArgumentNullException: Schema target points to null. (Parameter 'pointer')
+   at CounterStrikeSharp.API.Core.CCSPlayerController.get_PlayerPawn() in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Generated/Schema/Classes/CCSPlayerController.g.cs:line 235
+   at BotBuyPatch.BotBuyPatch.<>c__DisplayClass18_0.<OnRoundStart>b__7() in C:\Games\BETTERBOTS\FINAL\BotBuy\BotBuy.cs:line 258
+   at InvokeStub_Action.Invoke(Object, Object, IntPtr*)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   --- End of inner exception stack trace ---
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 101
+2026-07-27 22:09:37.892 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.ArgumentNullException: Schema target points to null. (Parameter 'pointer')
+   at CounterStrikeSharp.API.Core.CCSPlayerController.get_PlayerPawn() in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Generated/Schema/Classes/CCSPlayerController.g.cs:line 235
+   at BotBuyPatch.BotBuyPatch.<>c__DisplayClass18_0.<OnRoundStart>b__6() in C:\Games\BETTERBOTS\FINAL\BotBuy\BotBuy.cs:line 231
+   at InvokeStub_Action.Invoke(Object, Object, IntPtr*)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   --- End of inner exception stack trace ---
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 101
+2026-07-27 22:09:37.893 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.ArgumentNullException: Schema target points to null. (Parameter 'pointer')
+   at CounterStrikeSharp.API.Core.CCSPlayerController.get_PlayerPawn() in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Generated/Schema/Classes/CCSPlayerController.g.cs:line 235
+   at BotBuyPatch.BotBuyPatch.<>c__DisplayClass18_0.<OnRoundStart>b__5() in C:\Games\BETTERBOTS\FINAL\BotBuy\BotBuy.cs:line 213
+   at InvokeStub_Action.Invoke(Object, Object, IntPtr*)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   --- End of inner exception stack trace ---
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 101
+2026-07-27 23:11:48.400 +03:00 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+2026-07-27 23:11:48.493 +03:00 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+2026-07-27 23:11:48.496 +03:00 [INFO] (cssharp:GameDataProvider) Successfully loaded 46 game data entries from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+2026-07-27 23:11:48.497 +03:00 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admins.json
+2026-07-27 23:11:48.506 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 23:11:48.506 +03:00 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+2026-07-27 23:11:48.507 +03:00 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+2026-07-27 23:11:48.806 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAimImprover
+2026-07-27 23:11:48.873 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotAimImprover
+2026-07-27 23:11:48.895 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RayTraceImpl
+2026-07-27 23:11:48.897 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RayTraceImpl
+2026-07-27 23:11:48.903 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-07-27 23:11:49.381 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Patches - Bot AI
+2026-07-27 23:11:49.389 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotBuy
+2026-07-27 23:11:49.390 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotBuyPatch
+2026-07-27 23:11:49.397 +03:00 [INFO] (cssharp:PluginContext) Loading plugin PlayerSettings
+2026-07-27 23:11:49.439 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin PlayerSettings [Core]
+2026-07-27 23:11:49.446 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2_ExecAfter
+2026-07-27 23:11:49.448 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2_ExecAfter
+2026-07-27 23:11:49.460 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotState
+2026-07-27 23:11:49.465 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Smarter-Bot
+2026-07-27 23:11:49.471 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotControllerImpl
+2026-07-27 23:11:49.473 +03:00 [EROR] (cssharp:PluginContext) Failed to load plugin BotControllerImpl
+System.DllNotFoundException: Unable to load shared library 'BotController' or one of its dependencies. In order to help diagnose loading problems, consider using a tool like strace. If you're using glibc, consider setting the LD_DEBUG environment variable: 
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController: cannot open shared object file: No such file or directory
+
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerImpl.BotControllerPlugin.Load(Boolean hotReload)
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.Load(Boolean hotReload) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 236
+2026-07-27 23:11:49.478 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotControllerImpl
+2026-07-27 23:11:49.479 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotControllerImpl
+2026-07-27 23:11:49.486 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RoundDamageRecap
+2026-07-27 23:11:49.487 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RoundDamageRecap
+2026-07-27 23:11:49.494 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotHiderImpl
+2026-07-27 23:11:49.620 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotHiderImpl
+2026-07-27 23:11:49.635 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2-SimpleAdmin
+2026-07-27 23:11:49.759 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2-SimpleAdmin (RELEASE)
+2026-07-27 23:11:49.769 +03:00 [INFO] (cssharp:PluginContext) Loading plugin NadeSystem
+2026-07-27 23:11:49.830 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin NadeSystem
+2026-07-27 23:11:49.835 +03:00 [INFO] (cssharp:PluginContext) Loading plugin AgdsRandomizer
+2026-07-27 23:11:49.943 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin AgdsRandomizer
+2026-07-27 23:11:49.949 +03:00 [INFO] (cssharp:PluginContext) Loading plugin MenuManagerCore
+2026-07-27 23:11:49.958 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin MenuManager [Core]
+2026-07-27 23:11:50.022 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.InvalidOperationException: Nullable object must have a value.
+   at RayTraceImpl.NativeBridge.Initialize() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 173
+   at RayTraceImpl.RayTraceImpl.OnMetamodAllPluginsLoaded() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 51
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.BasePlugin.<>c__DisplayClass56_0`1.<RegisterListener>b__2(ScriptContext context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/BasePlugin.cs:line 305
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 86
+2026-07-27 23:11:58.357 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 23:12:00.357 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 23:55:36.493 +03:00 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+2026-07-27 23:55:36.556 +03:00 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+2026-07-27 23:55:36.558 +03:00 [INFO] (cssharp:GameDataProvider) Successfully loaded 46 game data entries from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+2026-07-27 23:55:36.560 +03:00 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admins.json
+2026-07-27 23:55:36.567 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 23:55:36.567 +03:00 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+2026-07-27 23:55:36.568 +03:00 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+2026-07-27 23:55:36.725 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAimImprover
+2026-07-27 23:55:36.768 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotAimImprover
+2026-07-27 23:55:36.787 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RayTraceImpl
+2026-07-27 23:55:36.789 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RayTraceImpl
+2026-07-27 23:55:36.793 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-07-27 23:55:37.276 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Patches - Bot AI
+2026-07-27 23:55:37.280 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotBuy
+2026-07-27 23:55:37.282 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotBuyPatch
+2026-07-27 23:55:37.286 +03:00 [INFO] (cssharp:PluginContext) Loading plugin PlayerSettings
+2026-07-27 23:55:37.319 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin PlayerSettings [Core]
+2026-07-27 23:55:37.324 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2_ExecAfter
+2026-07-27 23:55:37.325 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2_ExecAfter
+2026-07-27 23:55:37.331 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotState
+2026-07-27 23:55:37.340 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Smarter-Bot
+2026-07-27 23:55:37.344 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotControllerImpl
+2026-07-27 23:55:37.346 +03:00 [EROR] (cssharp:PluginContext) Failed to load plugin BotControllerImpl
+System.DllNotFoundException: Unable to load shared library 'BotController' or one of its dependencies. In order to help diagnose loading problems, consider using a tool like strace. If you're using glibc, consider setting the LD_DEBUG environment variable: 
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController.so: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/BotController: cannot open shared object file: No such file or directory
+/home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/dotnet/shared/Microsoft.NETCore.App/10.0.3/libBotController: cannot open shared object file: No such file or directory
+
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerApi.BotController.BotController_GetVersion()
+   at BotControllerImpl.BotControllerPlugin.Load(Boolean hotReload)
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.Load(Boolean hotReload) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 236
+2026-07-27 23:55:37.350 +03:00 [INFO] (cssharp:PluginContext) Unloading plugin BotControllerImpl
+2026-07-27 23:55:37.352 +03:00 [INFO] (cssharp:PluginContext) Finished unloading plugin BotControllerImpl
+2026-07-27 23:55:37.356 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RoundDamageRecap
+2026-07-27 23:55:37.357 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin RoundDamageRecap
+2026-07-27 23:55:37.361 +03:00 [INFO] (cssharp:PluginContext) Loading plugin BotHiderImpl
+2026-07-27 23:55:37.492 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotHiderImpl
+2026-07-27 23:55:37.507 +03:00 [INFO] (cssharp:PluginContext) Loading plugin CS2-SimpleAdmin
+2026-07-27 23:55:37.629 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2-SimpleAdmin (RELEASE)
+2026-07-27 23:55:37.635 +03:00 [INFO] (cssharp:PluginContext) Loading plugin NadeSystem
+2026-07-27 23:55:37.680 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin NadeSystem
+2026-07-27 23:55:37.684 +03:00 [INFO] (cssharp:PluginContext) Loading plugin AgdsRandomizer
+2026-07-27 23:55:37.787 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin AgdsRandomizer
+2026-07-27 23:55:37.791 +03:00 [INFO] (cssharp:PluginContext) Loading plugin MenuManagerCore
+2026-07-27 23:55:37.800 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin MenuManager [Core]
+2026-07-27 23:55:37.858 +03:00 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.InvalidOperationException: Nullable object must have a value.
+   at RayTraceImpl.NativeBridge.Initialize() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 173
+   at RayTraceImpl.RayTraceImpl.OnMetamodAllPluginsLoaded() in /app/source/managed/RayTrace/RayTraceImpl/RayTraceImpl.cs:line 51
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.BasePlugin.<>c__DisplayClass56_0`1.<RegisterListener>b__2(ScriptContext context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/BasePlugin.cs:line 305
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 86
+2026-07-27 23:55:46.414 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 23:55:48.413 +03:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-07-27 23:56:22.013 +03:00 [INFO] (cssharp:PluginContext) Loading plugin RetakesPlugin
+2026-07-27 23:56:22.021 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Retakes Plugin
+2026-07-27 23:56:22.027 +03:00 [INFO] (cssharp:PluginContext) Loading plugin InstadefusePlugin
+2026-07-27 23:56:22.032 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Instadefuse Plugin
+2026-07-27 23:56:22.038 +03:00 [INFO] (cssharp:PluginContext) Loading plugin ClutchAnnouncePlugin
+2026-07-27 23:56:22.040 +03:00 [INFO] (cssharp:PluginContext) Finished loading plugin Clutch Announce Plugin
