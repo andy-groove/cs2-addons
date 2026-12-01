@@ -1,1 +1,0 @@
-2026-07-27 21:33:14.312 +03:00 [INFO] plugin:BotRandomizer [BotRandomizer] Catalog loaded: 35 weapons, 1456 weapon paints, 10565 stickers, 81 charms; 158 charm positions for 16 weapons

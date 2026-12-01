@@ -1,0 +1,87 @@
+2026-12-01 04:28:55.443 +02:00 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+2026-12-01 04:28:55.492 +02:00 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+2026-12-01 04:28:55.495 +02:00 [INFO] (cssharp:GameDataProvider) Successfully loaded 45 game data entries from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+2026-12-01 04:28:55.496 +02:00 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admins.json
+2026-12-01 04:28:55.503 +02:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-12-01 04:28:55.503 +02:00 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+2026-12-01 04:28:55.503 +02:00 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+2026-12-01 04:28:55.652 +02:00 [INFO] (cssharp:PluginContext) Loading plugin BotAimImprover
+2026-12-01 04:28:55.671 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotAimImprover
+2026-12-01 04:28:55.675 +02:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-12-01 04:28:55.852 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin Bot AI - Patches
+2026-12-01 04:28:55.856 +02:00 [INFO] (cssharp:PluginContext) Loading plugin BotBuy
+2026-12-01 04:28:55.857 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotBuyPatch
+2026-12-01 04:28:55.881 +02:00 [INFO] (cssharp:PluginContext) Loading plugin PlayerSettings
+2026-12-01 04:28:55.897 +02:00 [EROR] (cssharp:PluginManager) Failed to load plugin from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/plugins/PlayerSettings/PlayerSettings.dll
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.IO.FileNotFoundException: Could not load file or assembly 'AnyBaseLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+
+File name: 'AnyBaseLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null'
+   at PlayerSettings.Storage.Init()
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at CounterStrikeSharp.API.Core.BasePlugin.InitializeConfig(Object instance, Type pluginType) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/BasePlugin.cs:line 424
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.Load(Boolean hotReload) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 223
+   at CounterStrikeSharp.API.Core.Plugin.Host.PluginManager.LoadPlugin(String path) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/Host/PluginManager.cs:line 189
+   at CounterStrikeSharp.API.Core.Plugin.Host.PluginManager.Load() in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/Host/PluginManager.cs:line 106
+2026-12-01 04:28:55.904 +02:00 [INFO] (cssharp:PluginContext) Loading plugin BotState
+2026-12-01 04:28:55.931 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin Smarter-Bot
+2026-12-01 04:28:55.934 +02:00 [INFO] (cssharp:PluginContext) Loading plugin BotControllerImpl
+2026-12-01 04:28:55.937 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotControllerImpl
+2026-12-01 04:28:55.941 +02:00 [INFO] (cssharp:PluginContext) Loading plugin RoundDamageRecap
+2026-12-01 04:28:55.946 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin RoundDamageRecap
+2026-12-01 04:28:55.953 +02:00 [INFO] (cssharp:PluginContext) Loading plugin BotHiderImpl
+2026-12-01 04:28:56.072 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotHiderImpl
+2026-12-01 04:28:56.083 +02:00 [INFO] (cssharp:PluginContext) Loading plugin CS2-SimpleAdmin
+2026-12-01 04:28:56.203 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2-SimpleAdmin (RELEASE)
+2026-12-01 04:28:56.208 +02:00 [INFO] (cssharp:PluginContext) Loading plugin NadeSystem
+2026-12-01 04:28:56.247 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin NadeSystem
+2026-12-01 04:28:56.251 +02:00 [INFO] (cssharp:PluginContext) Loading plugin AgdsRandomizer
+2026-12-01 04:28:56.640 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin AgdsRandomizer
+2026-12-01 04:28:56.644 +02:00 [INFO] (cssharp:PluginContext) Loading plugin MenuManagerCore
+2026-12-01 04:28:56.651 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin MenuManager [Core]
+2026-12-01 04:28:56.653 +02:00 [EROR] (cssharp:PluginManager) OnAllPluginsLoaded failed
+System.Collections.Generic.KeyNotFoundException: The given key 'settings:nfcore' was not present in the dictionary.
+   at System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   at CounterStrikeSharp.API.Core.Capabilities.PluginCapability`1.Get() in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Capabilities/PluginCapability.cs:line 17
+   at MenuManager.MenuManagerCore.OnAllPluginsLoaded(Boolean hotReload) in C:\Users\NickFox\source\repos\CSSharp\MenuManager\MenuManagerCore\Main.cs:line 77
+   at CounterStrikeSharp.API.Core.Plugin.Host.PluginManager.Load() in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/Host/PluginManager.cs:line 119
+2026-12-01 04:28:57.838 +02:00 [INFO] (cssharp:PluginContext) Unloading plugin CS2-SimpleAdmin (RELEASE)
+2026-12-01 04:28:57.843 +02:00 [INFO] (cssharp:PluginContext) Finished unloading plugin CS2-SimpleAdmin (RELEASE)
+2026-12-01 04:34:43.177 +02:00 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+2026-12-01 04:34:43.227 +02:00 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+2026-12-01 04:34:43.230 +02:00 [INFO] (cssharp:GameDataProvider) Successfully loaded 45 game data entries from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+2026-12-01 04:34:43.231 +02:00 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admins.json
+2026-12-01 04:34:43.237 +02:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-12-01 04:34:43.238 +02:00 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+2026-12-01 04:34:43.238 +02:00 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2-dedicated/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+2026-12-01 04:34:43.377 +02:00 [INFO] (cssharp:PluginContext) Loading plugin BotAimImprover
+2026-12-01 04:34:43.397 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotAimImprover
+2026-12-01 04:34:43.401 +02:00 [INFO] (cssharp:PluginContext) Loading plugin BotAI
+2026-12-01 04:34:43.582 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin Bot AI - Patches
+2026-12-01 04:34:43.585 +02:00 [INFO] (cssharp:PluginContext) Loading plugin BotBuy
+2026-12-01 04:34:43.587 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotBuyPatch
+2026-12-01 04:34:43.612 +02:00 [INFO] (cssharp:PluginContext) Loading plugin PlayerSettings
+2026-12-01 04:34:43.648 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin PlayerSettings [Core]
+2026-12-01 04:34:43.652 +02:00 [INFO] (cssharp:PluginContext) Loading plugin BotState
+2026-12-01 04:34:43.679 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin Smarter-Bot
+2026-12-01 04:34:43.682 +02:00 [INFO] (cssharp:PluginContext) Loading plugin BotControllerImpl
+2026-12-01 04:34:43.685 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotControllerImpl
+2026-12-01 04:34:43.688 +02:00 [INFO] (cssharp:PluginContext) Loading plugin RoundDamageRecap
+2026-12-01 04:34:43.693 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin RoundDamageRecap
+2026-12-01 04:34:43.700 +02:00 [INFO] (cssharp:PluginContext) Loading plugin BotHiderImpl
+2026-12-01 04:34:43.818 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin BotHiderImpl
+2026-12-01 04:34:43.829 +02:00 [INFO] (cssharp:PluginContext) Loading plugin CS2-SimpleAdmin
+2026-12-01 04:34:43.946 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin CS2-SimpleAdmin (RELEASE)
+2026-12-01 04:34:43.952 +02:00 [INFO] (cssharp:PluginContext) Loading plugin NadeSystem
+2026-12-01 04:34:43.991 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin NadeSystem
+2026-12-01 04:34:43.995 +02:00 [INFO] (cssharp:PluginContext) Loading plugin AgdsRandomizer
+2026-12-01 04:34:44.381 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin AgdsRandomizer
+2026-12-01 04:34:44.385 +02:00 [INFO] (cssharp:PluginContext) Loading plugin MenuManagerCore
+2026-12-01 04:34:44.392 +02:00 [INFO] (cssharp:PluginContext) Finished loading plugin MenuManager [Core]
+2026-12-01 04:34:52.583 +02:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.
+2026-12-01 04:34:54.583 +02:00 [INFO] (cssharp:AdminManager) Loaded admin data with 1 admins.

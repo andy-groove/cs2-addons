@@ -6,7 +6,7 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v10.0": {
-      "BotHiderImpl/1.0.0": {
+      "BotHiderImpl/0.7.2": {
         "dependencies": {
           "Lib.Harmony": "2.4.2"
         },
@@ -18,14 +18,15 @@
         "runtime": {
           "lib/net10.0/0Harmony.dll": {
             "assemblyVersion": "2.4.2.0",
-            "fileVersion": "2.4.2.0"
+            "fileVersion": "2.4.2.0",
+            "localPath": "0Harmony.dll"
           }
         }
       }
     }
   },
   "libraries": {
-    "BotHiderImpl/1.0.0": {
+    "BotHiderImpl/0.7.2": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

@@ -1,6 +1,0 @@
-2026-07-28 02:43:50.098 +03:00 [EROR] plugin:BotAimImprover [BotAimImprover] Fatal error during Load() (signature broken?). Plugin inactive.
-System.InvalidOperationException: PickNewAimSpot signature resolved to zero address.
-   at BotAimImprover.BotAimImprover.Load(Boolean hotReload) in C:\Games\BETTERBOTS\FINAL\BotAimImprover\BotAimImprover.cs:line 171
-2026-07-28 03:03:50.416 +03:00 [EROR] plugin:BotAimImprover [BotAimImprover] Fatal error during Load() (signature broken?). Plugin inactive.
-System.InvalidOperationException: PickNewAimSpot signature resolved to zero address.
-   at BotAimImprover.BotAimImprover.Load(Boolean hotReload) in C:\Games\BETTERBOTS\FINAL\BotAimImprover\BotAimImprover.cs:line 171
