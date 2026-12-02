@@ -238,22 +238,32 @@
         {
             "Flag": "@css/root",
             "DisplayName": "Bot Add (T)",
-            "Command": "bot_add_t"
+            "Command": "bat"
         },
         {
             "Flag": "@css/root",
             "DisplayName": "Bot Add (CT)",
-            "Command": "bot_add_ct"
+            "Command": "bact"
         },
         {
             "Flag": "@css/root",
             "DisplayName": "Bot Kick",
-            "Command": "bot_kick"
+            "Command": "bk"
         },
         {
             "Flag": "@css/root",
             "DisplayName": "Restart Game",
-            "Command": "mp_restartgame 1"
+            "Command": "rg"
+        },
+        {
+            "Flag": "@css/root",
+            "DisplayName": "Warmup End",
+            "Command": "wrme"
+        },
+        {
+            "Flag": "@css/root",
+            "DisplayName": "Freeze Time 5",
+            "Command": "ft5"
         },
         {
             "Flag": "@css/root",
@@ -274,6 +284,16 @@
             "Flag": "@css/root",
             "DisplayName": "Games Mode: Retakes",
             "Command": "gm_rt"
+        },
+        {
+            "Flag": "@css/root",
+            "DisplayName": "Practice: Fast",
+            "Command": "pr_fast"
+        },
+        {
+            "Flag": "@css/root",
+            "DisplayName": "Practice: Nades",
+            "Command": "pr_nades"
         },
         {
             "Flag": "@css/root",
