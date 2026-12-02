@@ -1,0 +1,1 @@
+2026-12-02 05:06:11.061 +02:00 [INFO] plugin:AgdsRandomizer [BotRandomizer] Catalog loaded: 35 weapons, 1456 weapon paints, 11917 stickers, 82 charms; 158 charm positions for 16 weapons

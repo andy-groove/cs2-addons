@@ -196,7 +196,7 @@
             }
         ]
     },
-    "DefaultMaps": ["de_cache", "de_anubis", "de_mirage", "de_inferno", "de_ancient", "de_dust2", "de_overpass"],
+    "DefaultMaps": ["de_cache", "de_anubis", "de_mirage", "de_inferno", "de_ancient", "de_cbble", "de_dust2", "de_overpass"],
     "WorkshopMaps": {
         "FastWarmup": 3083320026,
         "Splat": 3439120481,
@@ -264,6 +264,16 @@
             "Flag": "@css/root",
             "DisplayName": "Bot Nades Off",
             "Command": "ndoff"
+        },
+        {
+            "Flag": "@css/root",
+            "DisplayName": "Games Mode: Competitive",
+            "Command": "gm_comp"
+        },
+        {
+            "Flag": "@css/root",
+            "DisplayName": "Games Mode: Retakes",
+            "Command": "gm_rt"
         },
         {
             "Flag": "@css/root",

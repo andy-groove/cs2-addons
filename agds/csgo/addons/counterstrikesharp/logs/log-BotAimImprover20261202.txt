@@ -1,0 +1,1 @@
+2026-12-02 05:06:10.298 +02:00 [INFO] plugin:BotAimImprover [BotAimImprover] Loaded (Linux). PickNewAimSpot=0x000004C177536380
